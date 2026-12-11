@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORJUWAN CONTRACTING | Manpower, Equipment Rental &amp; Contracting in Saudi Arabia</title>
+<meta name="description" content="Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. (CR 2053123342). Certified manpower, heavy equipment and crane rental, and civil and mechanical contracting across Saudi Arabia.">
+<link rel="icon" href="images/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#082146; --navy:#0a2a66; --gold:#cc9a5c; --gold-d:#b0803f; --grey:#f4f4f4;
+  --text:#3d4452; --line:#e3e6ec; --r:12px; --r-sm:8px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:"Archivo",Arial,sans-serif;color:var(--text);line-height:1.75;font-size:16px;background:#fff}
+h1,h2,h3,h4,h5{font-family:"Titillium Web",Arial,sans-serif;color:var(--navy);line-height:1.2}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+ul{list-style:none}
+.container{max-width:1200px;margin:0 auto;padding:0 22px}
+section{padding:90px 0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.sub{display:block;color:var(--gold-d);font-family:"Titillium Web",sans-serif;font-weight:600;font-size:1rem;margin-bottom:8px}
+.title{font-size:2.5rem;font-weight:700;margin-bottom:18px}
+.btn{display:inline-block;background:var(--gold);color:var(--deep);font-family:"Titillium Web",sans-serif;font-weight:700;font-size:1.02rem;padding:13px 32px;border:2px solid var(--gold);border-radius:var(--r-sm);cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn.line{background:transparent;color:#fff;border-color:#fff;margin-left:12px}
+.btn.line:hover{background:#fff;color:var(--deep)}
+.btn.navy{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.navy:hover{background:transparent;color:var(--navy)}
+.head{text-align:center;max-width:660px;margin:0 auto 50px}
+
+/* header */
+header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;background:var(--deep);box-shadow:0 2px 14px rgba(8,33,70,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:var(--h);gap:20px;transition:height .3s}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand img{height:50px;width:auto;flex:none}
+.brand b{display:block;font-family:"Titillium Web",sans-serif;color:#fff;font-size:1.7rem;font-weight:700;letter-spacing:.14em;line-height:1.1}
+.brand small{display:block;color:var(--gold);font-family:"Titillium Web",sans-serif;font-weight:600;font-size:.7rem;letter-spacing:.07em;line-height:1.3;margin-top:3px}
+.menu{display:flex;gap:30px}
+.menu a{font-family:"Titillium Web",sans-serif;font-weight:600;color:#fff;padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.menu a:hover{color:var(--gold);border-color:var(--gold)}
+.call{display:flex;align-items:center;gap:11px;color:#fff;flex:none}
+.call .ic{width:42px;height:42px;background:var(--gold);border-radius:var(--r-sm);display:grid;place-items:center}
+.call small{display:block;font-size:.76rem;line-height:1.2;color:#b9c4d8}
+.call b{font-family:"Titillium Web",sans-serif;font-size:1.02rem}
+.burger{display:none;background:var(--gold);color:var(--deep);border:0;width:44px;height:44px;border-radius:var(--r-sm);font-size:1.4rem;cursor:pointer}
+
+/* hero */
+.hero{background:radial-gradient(circle at 80% 40%,#0f3a7a 0,var(--deep) 60%);color:#fff;position:relative;overflow:hidden;padding:120px 0 110px}
+.hero::after{content:"";position:absolute;right:-60px;top:50%;width:520px;height:600px;transform:translateY(-50%);background:url(images/logo-mark.svg) center/contain no-repeat;opacity:.1}
+.hero .container{position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.8rem);font-weight:700;max-width:16ch;margin-bottom:20px;animation:up .9s ease both}
+.hero p{max-width:560px;font-size:1.12rem;color:#d3dbea;margin-bottom:34px;animation:up .9s .15s ease both}
+.hero .acts{animation:up .9s .3s ease both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* about */
+.grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.ticks li{position:relative;padding-left:30px;margin-bottom:10px;color:var(--navy);font-weight:600}
+.ticks li::before{content:"";position:absolute;left:4px;top:8px;width:7px;height:13px;border:solid var(--gold);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.counters div{background:var(--grey);border-radius:var(--r);border-bottom:3px solid var(--gold);padding:16px;text-align:center}
+.counters b{display:block;font-family:"Titillium Web",sans-serif;font-size:2.2rem;color:var(--navy);line-height:1.2}
+.counters span{font-size:.9rem}
+.facts{background:var(--deep);color:#c8d2e4;border-radius:16px;padding:40px}
+.facts h3{color:#fff;font-size:1.5rem;margin-bottom:18px}
+.facts dt{color:var(--gold);font-family:"Titillium Web",sans-serif;font-weight:600;margin-top:16px}
+.facts dd{color:#fff}
+
+/* services */
+.grey{background:var(--grey)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:40px 30px;text-align:center;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(8,33,70,.12)}
+.card .ico{width:72px;height:72px;margin:0 auto 20px;background:var(--deep);border-radius:var(--r);display:grid;place-items:center}
+.card .ico svg{width:36px;height:36px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.45rem;margin-bottom:10px}
+.card p{margin-bottom:18px}
+.card button{background:none;border:0;border-bottom:2px solid var(--gold);font-family:"Titillium Web",sans-serif;font-weight:600;color:var(--navy);cursor:pointer;padding:0 0 2px;font-size:1rem}
+.card button:hover{color:var(--gold-d)}
+
+/* photo + accordion split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.splitpic{height:620px;border-radius:18px;background:url(images/refinery.jpg) center 25%/cover;clip-path:polygon(0 0,100% 0,92% 100%,0 100%)}
+details{border-bottom:1px solid #d9dce3}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:22px 4px;font-family:"Titillium Web",sans-serif;font-weight:700;font-size:1.5rem;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.9rem;font-weight:600;line-height:1}
+details[open] summary::after{content:"\2212"}
+summary:hover{color:var(--gold-d)}
+details .in{padding:0 4px 24px;animation:up .4s ease both}
+details .in li{position:relative;padding-left:22px;margin-bottom:5px}
+details .in li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:8px;background:var(--gold);border-radius:2px}
+
+/* experience */
+.exp{background:var(--gold)}
+.exp .title{color:#1b1b1d;text-align:center;margin-bottom:46px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.tile .ph{height:270px;border-radius:14px;background-size:cover;background-position:center 30%;clip-path:polygon(3% 0,100% 0,97% 100%,0 100%);margin-bottom:20px;transition:transform .3s}
+.tile:hover .ph{transform:scale(1.02)}
+.tile h3{color:#1b1b1d;font-size:1.55rem;font-weight:600;margin-bottom:4px}
+.tile p{color:#2d2a25}
+
+/* clients */
+.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.logos{display:flex;gap:22px;width:max-content;animation:slide 30s linear infinite;padding:6px 0}
+.marq:hover .logos{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(calc(-50% - 11px))}}
+.logos div{width:260px;flex:none;height:150px;border:1px solid var(--line);border-radius:var(--r);background:#fff;display:grid;place-items:center;padding:20px;transition:border-color .25s,box-shadow .25s}
+.logos div:hover{border-color:var(--gold);box-shadow:0 10px 24px rgba(8,33,70,.08)}
+.logos img{max-height:100px;max-width:100%;width:auto;object-fit:contain}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:0;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(8,33,70,.12)}
+.cinfo{background:var(--deep);color:#c8d2e4;padding:46px}
+.cinfo h3{color:#fff;font-size:1.7rem;margin-bottom:6px}
+.cinfo .row{display:flex;gap:16px;margin-top:24px}
+.cinfo .ci{width:44px;height:44px;flex:none;background:var(--gold);border-radius:var(--r-sm);display:grid;place-items:center}
+.cinfo h4{color:#fff;font-size:1.1rem}
+.cinfo a:hover{color:var(--gold)}
+.cform{background:#fff;padding:46px}
+form{display:grid;gap:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-family:"Titillium Web",sans-serif;font-weight:600;color:var(--navy);font-size:.95rem;margin-bottom:4px}
+input,textarea{width:100%;border:1px solid #cfd4de;border-radius:var(--r-sm);padding:12px 14px;font:inherit;background:#fff}
+input:focus,textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(204,154,92,.25)}
+
+/* footer */
+footer{background:var(--deep);color:#aebad0;padding:70px 0 0;font-size:.95rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:40px;padding-bottom:50px}
+footer h5{color:#fff;font-size:1.15rem;margin-bottom:16px}
+footer li{margin-bottom:9px}
+footer a:hover{color:var(--gold)}
+footer .brand{margin-bottom:16px}
+.copy{border-top:1px solid #1d3560;padding:20px 0;text-align:center;font-size:.9rem}
+
+/* popups */
+dialog{border:0;border-radius:16px;overflow:hidden;max-width:820px;width:calc(100% - 28px);margin:auto;padding:0;max-height:88vh;overflow-y:auto}
+dialog::backdrop{background:rgba(8,33,70,.7)}
+.dh{background:var(--deep);padding:20px 28px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.dh h4{color:#fff;text-transform:uppercase;letter-spacing:.05em;font-size:1.1rem}
+.dh button{background:none;border:0;color:#fff;font-size:2rem;line-height:1;cursor:pointer}
+.dh button:hover{color:var(--gold)}
+.db{padding:26px 28px 34px}
+.db h5{color:var(--navy);margin:18px 0 8px;font-size:1.1rem}
+.db ul{columns:2;column-gap:30px}
+.db li{position:relative;padding-left:24px;margin-bottom:5px;break-inside:avoid}
+.db li::before{content:"";position:absolute;left:3px;top:6px;width:6px;height:11px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+
+/* interactive polish */
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:100}
+header.sm{--h:68px;box-shadow:0 6px 22px rgba(8,33,70,.45)}
+header.sm .brand img{height:42px}
+.menu a.active{color:var(--gold);border-color:var(--gold)}
+.hexes i{position:absolute;background:url(images/logo-mark.svg) center/contain no-repeat;opacity:.07;transition:transform .2s ease-out;pointer-events:none}
+.hexes i:nth-child(1){width:150px;height:175px;left:6%;top:14%}
+.hexes i:nth-child(2){width:90px;height:105px;left:44%;bottom:10%;opacity:.12}
+.hexes i:nth-child(3){width:230px;height:270px;right:30%;top:-60px}
+.hero h1{background:linear-gradient(90deg,#fff 60%,var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--dl,0s)}
+.rv.in{opacity:1;transform:none}
+.card{transform-style:preserve-3d;will-change:transform}
+.splitpic,.tile .ph{cursor:zoom-in}
+#lb{background:transparent;max-width:none;width:auto;overflow:visible}
+#lb img{max-width:92vw;max-height:86vh;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+#top{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border:0;border-radius:var(--r-sm);background:var(--gold);color:var(--deep);font-size:1.4rem;font-weight:700;cursor:pointer;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s;z-index:60;box-shadow:0 8px 20px rgba(8,33,70,.3)}
+#top.show{opacity:1;transform:none;pointer-events:auto}
+#top:hover{background:var(--deep);color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.logos{animation:none}.marq{overflow-x:auto}}
+@media (max-width:991px){
+  .brand small{display:none}
+  .menu{display:none;position:absolute;top:var(--h);left:0;right:0;background:var(--deep);flex-direction:column;gap:0;padding:6px 22px 16px;border-top:1px solid #1d3560}
+  .menu.open{display:flex}
+  .menu a{padding:12px 0;border-bottom:1px solid #1d3560}
+  .burger{display:block}
+  .call small{display:none}
+  .grid2,.split,.contact{grid-template-columns:1fr}
+  .grid2{gap:36px}
+  .cards,.tiles{grid-template-columns:1fr}
+  
+  .fgrid{grid-template-columns:1fr 1fr}
+  .splitpic{height:380px;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}
+}
+@media (max-width:560px){
+  section{padding:60px 0}
+  .title{font-size:1.9rem}
+  .call{display:none}
+  .brand b{font-size:1.35rem}
+  .btn.line{margin:12px 0 0}
+  .two,.counters,.fgrid{grid-template-columns:1fr}
+  .db ul{columns:1}
+  .cinfo,.cform{padding:30px 24px}
+  summary{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Orjuwan Contracting">
+      <img src="images/logo-mark.svg" alt="">
+      <span><b>ORJUWAN</b><small>ZAKI BIN AHMED AL REBH GENERAL CONTRACTING EST.</small></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#clients">Clients</a><a href="#contact">Contact Us</a>
+    </nav>
+    <a class="call" href="tel:+966000000000">
+      <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#082146"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg></span>
+      <span><small>Call Us Now!</small><b>+966 00 000 0000</b></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hexes" aria-hidden="true"><i data-d="30"></i><i data-d="-55"></i><i data-d="80"></i></div>
+  <div class="container">
+    <h1>Manpower, equipment and contracting you can rely on</h1>
+    <p>A reliable provider of certified manpower, heavy equipment rental and contracting services across Saudi Arabia, committed to quality, safety and customer satisfaction.</p>
+    <div class="acts"><a class="btn" href="#services">Our Services</a><a class="btn line" href="#contact">Contact Us</a></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container grid2">
+    <div>
+      <span class="sub">About Orjuwan Contracting</span>
+      <h2 class="title">We're providing the best customer service</h2>
+      <p style="margin-bottom:20px">We take pride in delivering reliable, high-quality services to construction and industrial projects across the Kingdom of Saudi Arabia. We supply the people, the machines and the supervision, so your project keeps moving.</p>
+      <ul class="ticks">
+        <li>Certified and experienced workforce</li>
+        <li>Supervision by qualified professionals</li>
+        <li>Strong focus on quality, safety and trust</li>
+        <li>Ability to handle diverse and complex projects</li>
+      </ul>
+      <div class="counters">
+        <div><b data-n="3">0</b><span>Core Services</span></div>
+        <div><b data-n="4">0</b><span>Cities Covered</span></div>
+        <div><b data-n="6" data-plus>0</b><span>Valued Clients</span></div>
+      </div>
+    </div>
+    <dl class="facts">
+      <h3>Company at a glance</h3>
+      <dt>Legal name</dt><dd>Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est.</dd>
+      <dt>Commercial registration</dt><dd>CR No. 2053123342</dd>
+      <dt>Where we work</dt><dd>Dammam, Jubail, Riyadh and NEOM</dd>
+      <dt>Sectors served</dt><dd>Construction, oil and gas, industrial maintenance</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="grey" id="services">
+  <div class="container">
+    <div class="head"><span class="sub">Our Services</span><h2 class="title">Services we offer</h2></div>
+    <div class="cards">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
+        <h3>Technical Manpower</h3>
+        <p>Experienced and certified engineers, inspectors, supervisors, tradesmen and operators.</p>
+        <button data-open="d1">Read More</button>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21h16M7 21V7l10-4M7 7h10M17 3v9"/><circle cx="17" cy="16" r="1.6"/></svg></div>
+        <h3>Equipment Rentals</h3>
+        <p>Cranes, earthmoving machines, trucks and power equipment, with or without operators.</p>
+        <button data-open="d2">Read More</button>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6"/></svg></div>
+        <h3>Civil &amp; Mechanical Contracting</h3>
+        <p>Subcontract packages for civil, structural, piping and mechanical works.</p>
+        <button data-open="d3">Read More</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container split">
+    <div class="splitpic" role="img" aria-label="Engineer walking through an industrial plant at sunset"></div>
+    <div>
+      <details name="acc">
+        <summary>What We Do</summary>
+        <div class="in"><ul><li>Technical and specialized manpower supply</li><li>Heavy equipment and crane rentals</li><li>Civil and mechanical works</li><li>Construction and maintenance support</li></ul></div>
+      </details>
+      <details name="acc">
+        <summary>Our Strengths</summary>
+        <div class="in"><ul><li>Highly skilled and certified workforce</li><li>Supervision by qualified professionals</li><li>Strong focus on quality, reliability and trust</li><li>Ability to handle diverse and complex projects</li></ul></div>
+      </details>
+      <details name="acc">
+        <summary>Our Mission</summary>
+        <div class="in"><p>To support Saudi Arabia's construction and industrial sectors with qualified people and dependable equipment, improving efficiency, safety and quality in every project we serve.</p></div>
+      </details>
+      <details name="acc" open>
+        <summary>Work With Us</summary>
+        <div class="in"><p>We would be honored to collaborate with you on your upcoming projects and contribute to your success. At Orjuwan Contracting, we believe in building long-term partnerships through trust, quality and performance.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="exp">
+  <div class="container">
+    <h2 class="title">Our Experience &amp; Skill</h2>
+    <div class="tiles">
+      <div class="tile"><div class="ph" style="background-image:url(images/manpower.jpg)" role="img" aria-label="Site professional with tablet"></div><h3>Skilled Manpower</h3><p>Certified professionals for every trade</p></div>
+      <div class="tile"><div class="ph" style="background-image:url(images/maintenance.jpg)" role="img" aria-label="Project team reviewing plans"></div><h3>Contracting Services</h3><p>We aim to deliver everything on time</p></div>
+      <div class="tile"><div class="ph" style="background-image:url(images/equipment.jpg)" role="img" aria-label="Worker using power equipment"></div><h3>Modern Equipment</h3><p>Reliable equipment maintained to industry standards</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="clients">
+  <div class="container">
+    <div class="head"><span class="sub">Trusted By</span><h2 class="title">Our Clients</h2></div>
+    <div class="marq"><div class="logos">
+      <div><img src="images/clients/kanooz.png" alt="Kanooz Contracting Co"></div>
+      <div><img src="images/clients/gulf-asia.png" alt="Gulf Asia"></div>
+      <div><img src="images/clients/gulf-asia-contracting.png" alt="Gulf Asia Contracting W.L.L."></div>
+      <div><img src="images/clients/khonaini.png" alt="Khonaini International Co. Ltd"></div>
+      <div><img src="images/clients/anabeeb.png" alt="Anabeeb"></div>
+      <div><img src="images/clients/nsh.png" alt="NSH"></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="grey" id="contact">
+  <div class="container">
+    <div class="head"><span class="sub">Contact Us</span><h2 class="title">We are available here</h2></div>
+    <div class="contact">
+      <div class="cinfo">
+        <h3>Get in touch</h3>
+        <p>Tell us what you need and we will reply with a quote.</p>
+        <div class="row"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#082146" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><h4>Address</h4><p>[Add office address], Kingdom of Saudi Arabia</p></div></div>
+        <div class="row"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="#082146"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg></span><div><h4>Phone</h4><p><a href="tel:+966000000000">+966 00 000 0000</a></p></div></div>
+        <div class="row"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#082146" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><h4>Email</h4><p><a href="mailto:info@orjuwanz.com">info@orjuwanz.com</a></p></div></div>
+      </div>
+      <div class="cform">
+        <form action="https://formsubmit.co/info@orjuwanz.com" method="POST">
+          <input type="hidden" name="_subject" value="New website enquiry - Orjuwan Contracting">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="two">
+            <div><label for="n">Your Name *</label><input id="n" name="name" required></div>
+            <div><label for="e">Your Email *</label><input id="e" name="email" type="email" required></div>
+          </div>
+          <div class="two">
+            <div><label for="s">Your Subject *</label><input id="s" name="subject" required></div>
+            <div><label for="p">Contact Number</label><input id="p" name="phone" type="tel"></div>
+          </div>
+          <div><label for="m">Message *</label><textarea id="m" name="message" rows="5" required></textarea></div>
+          <div><button class="btn navy" type="submit">Send Message</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container fgrid">
+    <div>
+      <a class="brand" href="#home"><img src="images/logo-mark.svg" alt=""><span><b>ORJUWAN</b><small>GENERAL CONTRACTING EST.</small></span></a>
+      <p>Certified manpower, equipment rental and contracting across Saudi Arabia.<br>CR No. 2053123342</p>
+    </div>
+    <div><h5>Quick Links</h5><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#clients">Clients</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h5>Our Services</h5><ul><li><a href="#services">Technical Manpower</a></li><li><a href="#services">Equipment Rentals</a></li><li><a href="#services">Civil &amp; Mechanical Contracting</a></li></ul></div>
+    <div><h5>Office Details</h5><ul><li>[Add office address], Saudi Arabia</li><li><a href="tel:+966000000000">+966 00 000 0000</a></li><li><a href="mailto:info@orjuwanz.com">info@orjuwanz.com</a></li></ul></div>
+  </div>
+  <div class="copy">&copy; 2026 Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. All rights reserved.</div>
+</footer>
+
+<dialog id="lb"><img alt=""></dialog>
+<button id="top" aria-label="Back to top">&uarr;</button>
+
+<dialog id="d1">
+  <div class="dh"><h4>Technical Manpower</h4><button data-close aria-label="Close">&times;</button></div>
+  <div class="db">
+    <p>We supply experienced and technically competent personnel across all categories.</p>
+    <h5>Management and QA/QC</h5>
+    <ul><li>Construction Manager</li><li>Project Manager</li><li>Planning Engineer</li><li>QA/QC Manager</li><li>QC Supervisor</li><li>Quantity Surveyor</li><li>Document Controller</li><li>NDT Coordinator and Inspector</li><li>Civil, Mechanical, Electrical, Piping and Welding QC Inspectors</li></ul>
+    <h5>Engineers and HSE</h5>
+    <ul><li>Civil Engineer</li><li>Mechanical Engineer</li><li>Electrical Engineer</li><li>Instrument Engineer</li><li>Commissioning Engineer</li><li>HSE Manager</li><li>Safety Officer and Supervisor</li><li>Work Permit Receiver (Aramco certified)</li></ul>
+    <h5>Supervisors and foremen</h5>
+    <ul><li>Civil, Mechanical and Piping Supervisors</li><li>Electrical and Instrument Supervisors</li><li>Welding Supervisor</li><li>Foremen for all trades</li></ul>
+    <h5>Skilled trades</h5>
+    <ul><li>Welder 2G to 6G</li><li>Pipe Fitter and Fabricator</li><li>Electrician</li><li>Instrument Technician</li><li>Millwright</li><li>Scaffolder</li><li>Rigger Level I, II, III (Aramco and TUV certified)</li><li>Carpenter, Mason, Rebar Worker</li><li>Painter and Sandblaster</li></ul>
+    <h5>Operators and drivers</h5>
+    <ul><li>Crane Operator</li><li>Boom Truck Operator</li><li>Side Boom Operator</li><li>Forklift Operator</li><li>Bobcat Operator</li><li>Heavy Duty Driver</li></ul>
+  </div>
+</dialog>
+<dialog id="d2">
+  <div class="dh"><h4>Equipment Rentals</h4><button data-close aria-label="Close">&times;</button></div>
+  <div class="db">
+    <p>Rent well-maintained equipment backed by a dedicated customer service team.</p>
+    <h5>Lifting</h5><ul><li>Cranes, with or without operator</li><li>Side boom</li><li>Forklift, with or without operator</li><li>Manlift</li></ul>
+    <h5>Earthmoving</h5><ul><li>Loader and backhoe loader</li><li>Excavator</li><li>Dozer and grader</li><li>Bobcat</li><li>Compactors</li></ul>
+    <h5>Trucks and transport</h5><ul><li>Dump truck and trailer dump truck</li><li>Prime movers</li><li>Water tanker</li><li>Fuel tanker</li><li>Transit mixer</li><li>Bus</li></ul>
+    <h5>Power and tools</h5><ul><li>Generator</li><li>Air compressor</li><li>Welding machine</li></ul>
+  </div>
+</dialog>
+<dialog id="d3">
+  <div class="dh"><h4>Civil &amp; Mechanical Contracting</h4><button data-close aria-label="Close">&times;</button></div>
+  <div class="db">
+    <p>Subcontract packages managed by our own supervisors. Edit this list to match the work your company performs.</p>
+    <ul><li>Civil works and foundations</li><li>Structural steel fabrication and erection</li><li>Piping fabrication and installation</li><li>Mechanical installation</li><li>Painting and coating</li><li>Maintenance and shutdown support</li></ul>
+  </div>
+</dialog>
+
+<script>
+const menu=document.getElementById('menu'),burger=document.getElementById('burger');
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+menu.onclick=e=>{if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false')}};
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.open).showModal());
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.hasAttribute('data-close'))d.close()}));
+// accordion: one open at a time (fallback for browsers without the name attribute)
+document.querySelectorAll('details[name=acc]').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll('details[name=acc]').forEach(o=>{if(o!==d)o.open=false})}));
+// counters
+const run=el=>{const n=+el.dataset.n,p=el.hasAttribute('data-plus')?'+':'';let i=0;const t=setInterval(()=>{i++;el.textContent=i+(i===n?p:'');if(i>=n)clearInterval(t)},180)};
+const io=new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){run(x.target);o.unobserve(x.target)}}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(c=>io.observe(c));
+
+// interactive polish
+const $=q=>document.querySelector(q),$$=q=>document.querySelectorAll(q);
+// clone logos for the endless marquee
+const lg=$('.logos');[...lg.children].forEach(c=>{const k=c.cloneNode(true);k.setAttribute('aria-hidden','true');lg.appendChild(k)});
+// scroll: progress bar, shrinking header, back-to-top, active link
+const hd=$('header'),bar=$('#bar'),top=$('#top'),secs=[...$$('main section[id]')],links=[...$$('.menu a')];
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.width=(y/h*100)+'%';hd.classList.toggle('sm',y>40);top.classList.toggle('show',y>700);
+  let cur=secs[0].id;secs.forEach(x=>{if(x.offsetTop-120<=y)cur=x.id});
+  links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+top.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+// reveal on scroll, with a small stagger inside each group
+const rv=new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target);setTimeout(()=>x.target.classList.remove('rv','in'),1200)}}),{threshold:.15});
+$$('.card,.tile,.counters div,.facts,.splitpic,.head,.cinfo,.cform,.marq').forEach((el,i)=>{el.classList.add('rv');el.style.setProperty('--dl',(i%3)*.12+'s');rv.observe(el)});
+// hero: floating hexagons follow the mouse
+const hx=[...$$('.hexes i')];
+$('#home').addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+  hx.forEach(h=>{const d=+h.dataset.d;h.style.transform=`translate(${x*d}px,${y*d}px)`})});
+// service cards: gentle 3D tilt
+$$('.card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  c.style.transform=`perspective(700px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-6px)`});
+  c.addEventListener('mouseleave',()=>c.style.transform='')});
+// click a photo to enlarge
+const lb=$('#lb'),lbi=lb.querySelector('img');
+$$('.splitpic,.tile .ph').forEach(p=>{p.tabIndex=0;const open=()=>{lbi.src=p.style.backgroundImage?p.style.backgroundImage.slice(5,-2):'images/refinery.jpg';lbi.alt=p.getAttribute('aria-label')||'';lb.showModal()};
+  p.onclick=open;p.onkeydown=e=>{if(e.key==='Enter')open()}});
+lb.addEventListener('click',()=>lb.close());
+</script>
+</body>
+</html>
