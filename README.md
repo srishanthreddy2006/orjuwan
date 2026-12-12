@@ -1,7 +1,8 @@
 # Orjuwan Contracting website
 
 One-page static website (plain HTML, CSS and JavaScript, no build step) for
-Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est.
+Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est., with English and
+Arabic translations and right-to-left layout support.
 
 ## Structure
 

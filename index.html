@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
 <link rel="icon" href="images/logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --deep:#082146; --navy:#0a2a66; --gold:#cc9a5c; --gold-d:#b0803f; --grey:#f4f4f4;
@@ -175,6 +175,25 @@ body{overflow-x:clip}
 #top{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border:0;border-radius:var(--r-sm);background:var(--gold);color:var(--deep);font-size:1.4rem;font-weight:700;cursor:pointer;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s;z-index:60;box-shadow:0 8px 20px rgba(8,33,70,.3)}
 #top.show{opacity:1;transform:none;pointer-events:auto}
 #top:hover{background:var(--deep);color:var(--gold)}
+html[dir="rtl"] body{font-family:"Noto Sans Arabic","Archivo",Arial,sans-serif;line-height:1.9}
+html[dir="rtl"] body h1,html[dir="rtl"] body h2,html[dir="rtl"] body h3,html[dir="rtl"] body h4,html[dir="rtl"] body h5,
+html[dir="rtl"] body .sub,html[dir="rtl"] body .btn,html[dir="rtl"] body .brand b,html[dir="rtl"] body .brand small,
+html[dir="rtl"] body .menu a,html[dir="rtl"] body summary,html[dir="rtl"] body label,html[dir="rtl"] body footer{font-family:"Noto Sans Arabic","Archivo",Arial,sans-serif}
+.language{flex:none;border:1px solid var(--gold);border-radius:var(--r-sm);background:transparent;color:#fff;padding:9px 10px;font:600 .9rem "Archivo",Arial,sans-serif;cursor:pointer}
+.language:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.language option{background:#fff;color:var(--deep)}
+html[dir="rtl"] body .language{font-family:"Noto Sans Arabic",Arial,sans-serif}
+html[dir="rtl"] body .hero::after{right:auto;left:-60px}
+html[dir="rtl"] body .ticks li{padding-left:0;padding-right:30px}
+html[dir="rtl"] body .ticks li::before{left:auto;right:4px;transform:rotate(45deg) scaleX(-1)}
+html[dir="rtl"] body details .in li{padding-left:0;padding-right:22px}
+html[dir="rtl"] body details .in li::before{left:auto;right:0}
+html[dir="rtl"] body .db li{padding-left:0;padding-right:24px}
+html[dir="rtl"] body .db li::before{left:auto;right:3px;transform:rotate(45deg) scaleX(-1)}
+html[dir="rtl"] body .btn.line{margin-left:0;margin-right:12px}
+html[dir="rtl"] body #top{right:auto;left:22px}
+html[dir="rtl"] body input,html[dir="rtl"] body textarea{direction:rtl}
+html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{direction:ltr;text-align:right}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.logos{animation:none}.marq{overflow-x:auto}}
 @media (max-width:991px){
   .brand small{display:block;font-size:.58rem;letter-spacing:.025em;max-width:220px}
@@ -224,6 +243,10 @@ body{overflow-x:clip}
     <nav class="menu" id="menu" aria-label="Main">
       <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#clients">Clients</a><a href="#contact">Contact Us</a>
     </nav>
+    <select class="language" id="language" aria-label="Select language">
+      <option value="en">English</option>
+      <option value="ar">العربية</option>
+    </select>
     <a class="call" href="tel:+966590767595">
       <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#082146"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg></span>
       <span><small>Call Us Now!</small><b>+966 59 076 7595</b></span>
@@ -238,7 +261,7 @@ body{overflow-x:clip}
   <div class="container">
     <h1>Manpower, equipment and contracting <span>you can rely on</span></h1>
     <p class="tagline">QUALITY MAN POWER • RELIABLE SERVICE..</p>
-    <p>Our core strength is technical manpower, supported by dependable equipment rentals and civil and mechanical contracting around the Kingdom of Saudi Arabia.</p>
+    <p>Technical manpower is our core service. We provide certified, experienced professionals—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—matched to your project needs from planning through execution.</p>
     <div class="acts"><a class="btn" href="#services">Our Services</a><a class="btn line" href="#contact">Contact Us</a></div>
   </div>
 </section>
@@ -441,6 +464,131 @@ body{overflow-x:clip}
 </dialog>
 
 <script>
+const translations={
+  "ORJUWAN CONTRACTING | Manpower, Equipment Rental & Contracting in Saudi Arabia":"أورجوان للمقاولات | القوى العاملة وتأجير المعدات والمقاولات في المملكة العربية السعودية",
+  "Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. Technical manpower, equipment rental, and civil and mechanical contracting around the Kingdom of Saudi Arabia.":"مؤسسة أورجوان زكي بن أحمد الربح للمقاولات العامة. القوى العاملة الفنية وتأجير المعدات ومقاولات الأعمال المدنية والميكانيكية في أنحاء المملكة العربية السعودية.",
+  "Main":"القائمة الرئيسية","Home":"الرئيسية","About":"من نحن","Services":"خدماتنا","Clients":"عملاؤنا","Contact Us":"اتصل بنا",
+  "Call Us Now!":"اتصل بنا الآن!","Menu":"القائمة","Select language":"اختر اللغة",
+  "ZAKI BIN AHMED AL REBH GENERAL CONTRACTING EST.":"مؤسسة زكي بن أحمد الربح للمقاولات العامة",
+  "Manpower, equipment and contracting":"القوى العاملة والمعدات والمقاولات","you can rely on":"التي يمكنكم الاعتماد عليها",
+  "QUALITY MAN POWER • RELIABLE SERVICE..":"قوى عاملة مؤهلة • خدمات موثوقة",
+  "Technical manpower is our core service. We provide certified, experienced professionals—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—matched to your project needs from planning through execution.":"القوى العاملة الفنية هي خدمتنا الأساسية. نوفر كوادر معتمدة وذات خبرة، تشمل المهندسين ومفتشي ضمان ومراقبة الجودة والصحة والسلامة والبيئة والمشرفين والفنيين المهرة ومشغلي المعدات، بما يتناسب مع احتياجات مشروعكم من التخطيط وحتى التنفيذ.",
+  "Our Services":"خدماتنا","About Orjuwan Contracting":"عن أورجوان للمقاولات",
+  "We're providing the best customer service":"نقدم لكم أفضل خدمة للعملاء",
+  "We take pride in delivering reliable, high-quality services to construction and industrial projects across the Kingdom of Saudi Arabia. We supply the people, the machines and the supervision, so your project keeps moving.":"نفخر بتقديم خدمات موثوقة وعالية الجودة لمشاريع البناء والصناعة في جميع أنحاء المملكة العربية السعودية. نوفر الكفاءات والمعدات والإشراف لضمان استمرار تقدم مشروعكم.",
+  "Certified and experienced workforce":"قوى عاملة معتمدة وذات خبرة","Supervision by qualified professionals":"إشراف من مختصين مؤهلين",
+  "Strong focus on quality, safety and trust":"تركيز راسخ على الجودة والسلامة والثقة","Ability to handle diverse and complex projects":"القدرة على تنفيذ مشاريع متنوعة ومعقدة",
+  "Certified Crew":"كوادر معتمدة","Heavy Units in Our Fleet":"معدة ثقيلة ضمن أسطولنا","Cities Covered":"مدن نخدمها",
+  "Company at a glance":"لمحة عن الشركة","Legal name":"الاسم القانوني",
+  "Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est.":"مؤسسة أورجوان زكي بن أحمد الربح للمقاولات العامة",
+  "Where we work":"نطاق عملنا","Around the Kingdom of Saudi Arabia":"في جميع أنحاء المملكة العربية السعودية",
+  "Sectors served":"القطاعات التي نخدمها","Construction, oil and gas, industrial maintenance":"الإنشاءات والنفط والغاز والصيانة الصناعية",
+  "Services we offer":"الخدمات التي نقدمها","Technical Manpower":"القوى العاملة الفنية",
+  "Our primary service: experienced, certified technical personnel matched to your project needs, from planning through execution.":"خدمتنا الأساسية: توفير كوادر فنية مؤهلة ومعتمدة، تتناسب مع احتياجات مشروعكم من التخطيط وحتى التنفيذ.",
+  "Engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople and equipment operators support safe, reliable project delivery.":"مهندسون ومفتشو ضمان ومراقبة الجودة والصحة والسلامة والبيئة ومشرفون وفنيون مهرة ومشغلو معدات، لدعم تنفيذ المشاريع بأمان وموثوقية.",
+  "Read More":"اقرأ المزيد","Equipment Rentals":"تأجير المعدات",
+  "Cranes, earthmoving machines, trucks and power equipment, with or without operators.":"رافعات ومعدات تحريك التربة وشاحنات ومعدات طاقة، مع مشغلين أو من دونهم.",
+  "Civil & Mechanical Contracting":"المقاولات المدنية والميكانيكية",
+  "Subcontract packages for civil, structural, piping and mechanical works.":"تنفيذ أعمال مقاولات من الباطن للأعمال المدنية والإنشائية والأنابيب والميكانيكا.",
+  "Engineer walking through an industrial plant at sunset":"مهندس يتجول في منشأة صناعية عند الغروب",
+  "What We Do":"ماذا نقدم","Technical and specialized manpower supply":"توفير القوى العاملة الفنية والمتخصصة",
+  "Heavy equipment and crane rentals":"تأجير المعدات الثقيلة والرافعات","Civil and mechanical works":"الأعمال المدنية والميكانيكية",
+  "Construction and maintenance support":"دعم أعمال الإنشاء والصيانة","Our Strengths":"نقاط قوتنا",
+  "Highly skilled and certified workforce":"قوى عاملة عالية المهارة ومعتمدة",
+  "Strong focus on quality, reliability and trust":"تركيز راسخ على الجودة والموثوقية والثقة",
+  "Our Mission":"رسالتنا",
+  "To support Saudi Arabia's construction and industrial sectors with qualified people and dependable equipment, improving efficiency, safety and quality in every project we serve.":"دعم قطاعي الإنشاءات والصناعة في المملكة العربية السعودية بكوادر مؤهلة ومعدات موثوقة، وتعزيز الكفاءة والسلامة والجودة في كل مشروع نخدمه.",
+  "Work With Us":"اعملوا معنا",
+  "We would be honored to collaborate with you on your upcoming projects and contribute to your success. At Orjuwan Contracting, we believe in building long-term partnerships through trust, quality and performance.":"يسعدنا التعاون معكم في مشاريعكم القادمة والمساهمة في نجاحكم. نؤمن في أورجوان للمقاولات ببناء شراكات طويلة الأمد قائمة على الثقة والجودة والأداء.",
+  "Why Choose Us":"لماذا تختاروننا","Because Quality and":"لأن الجودة و","Trust Matter.":"الثقة أساس النجاح.",
+  "We are a leading Construction & Project Support Division, actively engaged in workforce solutions for maintenance, construction, and industrial projects. Our team consists of skilled professionals dedicated to ensuring efficiency, safety, and quality in every project we undertake.":"نقدم حلولاً متكاملة لدعم المشاريع والإنشاءات، مع توفير القوى العاملة لمشاريع الصيانة والإنشاءات والصناعة. ويكرس فريقنا من المختصين مهاراته لضمان الكفاءة والسلامة والجودة في كل مشروع نتولاه.",
+  "Our Experience & Skill":"خبراتنا ومهاراتنا",
+  "Site professional with tablet":"مختص في موقع العمل يحمل جهازاً لوحياً",
+  "Our core service: certified engineers, inspectors, supervisors, skilled tradespeople and operators for industrial and construction projects.":"خدمتنا الأساسية: توفير مهندسين ومفتشين ومشرفين وفنيين ومشغلين معتمدين للمشاريع الصناعية والإنشائية.",
+  "Project team reviewing plans":"فريق مشروع يراجع المخططات","Contracting Services":"خدمات المقاولات",
+  "Civil, structural, piping and mechanical works supported by experienced project supervision.":"أعمال مدنية وإنشائية وأعمال أنابيب وميكانيكا بإشراف خبراء مشاريع.",
+  "Worker using power equipment":"عامل يستخدم معدات كهربائية","Modern Equipment":"معدات حديثة",
+  "Reliable heavy equipment and crane rentals maintained to industry standards.":"تأجير معدات ثقيلة ورافعات موثوقة، تتم صيانتها وفقاً لمعايير القطاع.",
+  "Trusted By":"محل ثقة","Our Clients":"عملاؤنا","Contact Us":"اتصل بنا","We are available here":"نحن في خدمتكم",
+  "Get in touch":"تواصلوا معنا","Tell us what you need and we will reply with a quote.":"أخبرونا بما تحتاجون إليه وسنرد عليكم بعرض سعر.",
+  "Address":"العنوان","Phone":"الهاتف","Email":"البريد الإلكتروني","Direct:":"مباشر:",
+  "Your Name *":"الاسم *","Your Email *":"البريد الإلكتروني *","Your Subject *":"الموضوع *",
+  "Contact Number":"رقم التواصل","Message *":"الرسالة *","Send Message":"إرسال الرسالة",
+  "GENERAL CONTRACTING EST.":"للمقاولات العامة",
+  "Technical manpower is our core service, supported by equipment rental and contracting around the Kingdom of Saudi Arabia.":"القوى العاملة الفنية هي خدمتنا الأساسية، إلى جانب تأجير المعدات وأعمال المقاولات في أنحاء المملكة العربية السعودية.",
+  "Quick Links":"روابط سريعة","About Us":"من نحن","Contact":"التواصل","Office Details":"تفاصيل المكتب",
+  "EDJC8593, 1st Floor, 8593 Al Khazzan St,":"EDJC8593، الطابق الأول، 8593 شارع الخزان،",
+  "Dammam 32242–3513, Saudi Arabia":"الدمام 32242–3513، المملكة العربية السعودية",
+  "EDJC8593, 1st Floor, 8593 Al Khazzan St, Dammam 32242–3513, Saudi Arabia":"EDJC8593، الطابق الأول، 8593 شارع الخزان، الدمام 32242–3513، المملكة العربية السعودية",
+  "© 2026 Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. All rights reserved.":"© 2026 مؤسسة أورجوان زكي بن أحمد الربح للمقاولات العامة. جميع الحقوق محفوظة.",
+  "Back to top":"العودة إلى الأعلى","Close":"إغلاق",
+  "We supply experienced and technically competent personnel across all categories.":"نوفر كوادر ذات خبرة وكفاءة فنية في جميع التخصصات.",
+  "Management and QA/QC":"الإدارة وضمان ومراقبة الجودة","Construction Manager":"مدير إنشاءات","Project Manager":"مدير مشروع",
+  "Planning Engineer":"مهندس تخطيط","QA/QC Manager":"مدير ضمان ومراقبة الجودة","QC Supervisor":"مشرف مراقبة الجودة",
+  "Quantity Surveyor":"حاصر كميات","Document Controller":"مراقب وثائق","NDT Coordinator and Inspector":"منسق ومفتش فحوصات غير إتلافية",
+  "Civil, Mechanical, Electrical, Piping and Welding QC Inspectors":"مفتشو مراقبة جودة مدنيون وميكانيكيون وكهربائيون وأنابيب ولحام",
+  "Engineers and HSE":"المهندسون والصحة والسلامة والبيئة","Civil Engineer":"مهندس مدني","Mechanical Engineer":"مهندس ميكانيكي",
+  "Electrical Engineer":"مهندس كهربائي","Instrument Engineer":"مهندس أجهزة","Commissioning Engineer":"مهندس تشغيل",
+  "HSE Manager":"مدير الصحة والسلامة والبيئة","Safety Officer and Supervisor":"مسؤول ومشرف سلامة",
+  "Work Permit Receiver (Aramco certified)":"مستلم تصاريح عمل (معتمد من أرامكو)",
+  "Supervisors and foremen":"المشرفون ورؤساء العمال","Civil, Mechanical and Piping Supervisors":"مشرفو الأعمال المدنية والميكانيكية والأنابيب",
+  "Electrical and Instrument Supervisors":"مشرفو الكهرباء والأجهزة","Welding Supervisor":"مشرف لحام","Foremen for all trades":"رؤساء عمال لجميع التخصصات",
+  "Skilled trades":"الفنيون المهرة","Welder 2G to 6G":"لحام من 2G إلى 6G","Pipe Fitter and Fabricator":"فني تركيب وتصنيع أنابيب",
+  "Electrician":"كهربائي","Instrument Technician":"فني أجهزة","Millwright":"فني تركيب وصيانة المعدات",
+  "Scaffolder":"فني سقالات","Rigger Level I, II, III (Aramco and TUV certified)":"فني ربط أحمال، المستويات I وII وIII (معتمد من أرامكو وTUV)",
+  "Carpenter, Mason, Rebar Worker":"نجار وبنّاء وعامل حديد تسليح","Painter and Sandblaster":"دهان وفني سفع رملي",
+  "Operators and drivers":"المشغلون والسائقون","Crane Operator":"مشغل رافعة","Boom Truck Operator":"مشغل شاحنة رافعة",
+  "Side Boom Operator":"مشغل رافعة جانبية","Forklift Operator":"مشغل رافعة شوكية","Bobcat Operator":"مشغل بوبكات",
+  "Heavy Duty Driver":"سائق مركبات ثقيلة","Rent well-maintained equipment backed by a dedicated customer service team.":"استأجروا معدات تتم صيانتها جيداً، مع دعم من فريق متخصص لخدمة العملاء.",
+  "Lifting":"معدات الرفع","Cranes, with or without operator":"رافعات، مع مشغل أو من دونه","Side boom":"رافعة جانبية",
+  "Forklift, with or without operator":"رافعة شوكية، مع مشغل أو من دونه","Manlift":"رافعة أفراد",
+  "Earthmoving":"معدات تحريك التربة","Loader and backhoe loader":"لودر ولودر حفار","Excavator":"حفارة",
+  "Dozer and grader":"جرافة وممهدة طرق","Bobcat":"بوبكات","Compactors":"مداحل",
+  "Trucks and transport":"الشاحنات والنقل","Dump truck and trailer dump truck":"شاحنة قلابة ومقطورة قلابة",
+  "Prime movers":"شاحنات قاطرة","Water tanker":"صهريج مياه","Fuel tanker":"صهريج وقود","Transit mixer":"خلاطة خرسانة",
+  "Bus":"حافلة","Power and tools":"معدات الطاقة والأدوات","Generator":"مولد كهربائي","Air compressor":"ضاغط هواء",
+  "Welding machine":"آلة لحام","Subcontract packages managed by our own supervisors. Edit this list to match the work your company performs.":"حزم أعمال مقاولات من الباطن يشرف عليها مشرفونا. تشمل الخدمات التي نقدمها ما يلي:",
+  "Civil works and foundations":"الأعمال المدنية والأساسات","Structural steel fabrication and erection":"تصنيع وتركيب الهياكل الفولاذية",
+  "Piping fabrication and installation":"تصنيع وتركيب الأنابيب","Mechanical installation":"التركيبات الميكانيكية",
+  "Painting and coating":"الطلاء والطلاءات الواقية","Maintenance and shutdown support":"دعم الصيانة وأعمال التوقف"
+};
+const language=document.getElementById('language');
+const textNodes=[];
+const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(walker.nextNode())if(walker.currentNode.nodeValue.trim())textNodes.push({node:walker.currentNode,english:walker.currentNode.nodeValue});
+const englishTitle=document.title;
+const englishDescription=document.querySelector('meta[name="description"]').content;
+const attributeTranslations=[
+  ['nav','aria-label','Main','التنقل الرئيسي'],
+  ['.brand','aria-label','Orjuwan Contracting','أورجوان للمقاولات'],
+  ['#burger','aria-label','Menu','القائمة'],
+  ['#top','aria-label','Back to top','العودة إلى الأعلى'],
+  ['.splitpic','aria-label','Engineer walking through an industrial plant at sunset','مهندس يتجول في منشأة صناعية عند الغروب'],
+  ['.tile:nth-child(1) .ph','aria-label','Site professional with tablet','مختص في موقع العمل يحمل جهازاً لوحياً'],
+  ['.tile:nth-child(2) .ph','aria-label','Project team reviewing plans','فريق مشروع يراجع المخططات'],
+  ['.tile:nth-child(3) .ph','aria-label','Worker using power equipment','عامل يستخدم معدات كهربائية']
+];
+document.querySelectorAll('dialog [data-close]').forEach(button=>button.setAttribute('aria-label','Close'));
+const setLanguage=code=>{
+  const arabic=code==='ar';
+  document.documentElement.lang=arabic?'ar':'en';
+  document.documentElement.dir=arabic?'rtl':'ltr';
+  textNodes.forEach(({node,english})=>{
+    const trimmed=english.trim();
+    const translated=translations[trimmed];
+    node.nodeValue=arabic&&translated?english.replace(trimmed,translated):english;
+  });
+  document.title=arabic?translations[englishTitle]:englishTitle;
+  document.querySelector('meta[name="description"]').content=arabic?translations[englishDescription]:englishDescription;
+  attributeTranslations.forEach(([selector,name,english,translated])=>{
+    const element=document.querySelector(selector);
+    if(element)element.setAttribute(name,arabic?translated:english);
+  });
+  document.querySelectorAll('dialog [data-close]').forEach(button=>button.setAttribute('aria-label',arabic?'إغلاق':'Close'));
+  language.setAttribute('aria-label',arabic?'اختر اللغة':'Select language');
+};
+language.addEventListener('change',()=>setLanguage(language.value));
+
 const menu=document.getElementById('menu'),burger=document.getElementById('burger');
 burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
 menu.onclick=e=>{if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false')}};
