@@ -57,6 +57,10 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 .hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.8rem);font-weight:700;max-width:16ch;margin-bottom:20px;animation:up .9s ease both}
 .hero .tagline{font-size:.82rem;font-weight:600;letter-spacing:.08em;color:var(--gold);margin:-8px 0 12px;animation:up .9s .08s ease both}
 .hero p{max-width:560px;font-size:1.12rem;color:#d3dbea;margin-bottom:34px;animation:up .9s .15s ease both}
+.hero-services{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 28px;max-width:840px;margin-bottom:32px}
+.hero-service{border-inline-start:2px solid var(--gold);padding-inline-start:14px}
+.hero-service.primary{grid-row:span 2}
+.hero .hero-service p{max-width:none;margin:0;color:#fff;font-size:.95rem;line-height:1.55;animation:none}
 .hero .acts{animation:up .9s .3s ease both}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 
@@ -179,9 +183,10 @@ html[dir="rtl"] body{font-family:"Noto Sans Arabic","Archivo",Arial,sans-serif;l
 html[dir="rtl"] body h1,html[dir="rtl"] body h2,html[dir="rtl"] body h3,html[dir="rtl"] body h4,html[dir="rtl"] body h5,
 html[dir="rtl"] body .sub,html[dir="rtl"] body .btn,html[dir="rtl"] body .brand b,html[dir="rtl"] body .brand small,
 html[dir="rtl"] body .menu a,html[dir="rtl"] body summary,html[dir="rtl"] body label,html[dir="rtl"] body footer{font-family:"Noto Sans Arabic","Archivo",Arial,sans-serif}
-.language{flex:none;border:1px solid var(--gold);border-radius:var(--r-sm);background:transparent;color:#fff;padding:9px 10px;font:600 .9rem "Archivo",Arial,sans-serif;cursor:pointer}
+.language{display:inline-flex;align-items:center;gap:8px;flex:none;border:1px solid var(--gold);border-radius:var(--r-sm);background:transparent;color:#fff;padding:9px 10px;font:600 .9rem "Archivo",Arial,sans-serif;cursor:pointer}
 .language:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.language option{background:#fff;color:var(--deep)}
+.language svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.language-label{white-space:nowrap}
 html[dir="rtl"] body .language{font-family:"Noto Sans Arabic",Arial,sans-serif}
 html[dir="rtl"] body .hero::after{right:auto;left:-60px}
 html[dir="rtl"] body .ticks li{padding-left:0;padding-right:30px}
@@ -196,6 +201,7 @@ html[dir="rtl"] body input,html[dir="rtl"] body textarea{direction:rtl}
 html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{direction:ltr;text-align:right}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.logos{animation:none}.marq{overflow-x:auto}}
 @media (max-width:991px){
+  .rv-l,.rv-r{transform:translateY(34px)}
   .brand small{display:block;font-size:.58rem;letter-spacing:.025em;max-width:220px}
   .menu{display:none;position:absolute;top:var(--h);left:0;right:0;background:var(--deep);flex-direction:column;gap:0;padding:6px 22px 16px;border-top:1px solid #1d3560}
   .menu.open{display:flex}
@@ -211,6 +217,9 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
   .splitpic{height:380px}
 }
 @media (max-width:560px){
+  .hero{padding:80px 0 70px}
+  .hero-services{grid-template-columns:1fr;gap:14px}
+  .hero-service.primary{grid-row:auto}
   section{padding:60px 0}
   .title{font-size:1.9rem}
   .call{display:none}
@@ -243,10 +252,10 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
     <nav class="menu" id="menu" aria-label="Main">
       <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#clients">Clients</a><a href="#contact">Contact Us</a>
     </nav>
-    <select class="language" id="language" aria-label="Select language">
-      <option value="en">English</option>
-      <option value="ar">العربية</option>
-    </select>
+    <button class="language" id="language" type="button" aria-label="Switch to Arabic">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 0 0 18M12 3a15 15 0 0 1 0 18"/></svg>
+      <span class="language-label" dir="auto">العربية</span>
+    </button>
     <a class="call" href="tel:+966590767595">
       <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#082146"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg></span>
       <span><small>Call Us Now!</small><b>+966 59 076 7595</b></span>
@@ -261,7 +270,17 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
   <div class="container">
     <h1>Manpower, equipment and contracting <span>you can rely on</span></h1>
     <p class="tagline">QUALITY MAN POWER • RELIABLE SERVICE..</p>
-    <p>Technical manpower is our core service. We provide certified, experienced professionals—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—matched to your project needs from planning through execution.</p>
+    <div class="hero-services">
+      <article class="hero-service primary">
+        <p>Experienced technical staff—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—are matched to project requirements, helping clients maintain safe, reliable progress from planning through execution on site.</p>
+      </article>
+      <article class="hero-service">
+        <p>Reliable rentals of cranes, trucks, and earthmoving equipment.</p>
+      </article>
+      <article class="hero-service">
+        <p>Civil, structural, piping, and mechanical works, professionally supervised.</p>
+      </article>
+    </div>
     <div class="acts"><a class="btn" href="#services">Our Services</a><a class="btn line" href="#contact">Contact Us</a></div>
   </div>
 </section>
@@ -300,20 +319,19 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
       <article class="card primary-service">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
         <h3>Technical Manpower</h3>
-        <p>Our primary service: experienced, certified technical personnel matched to your project needs, from planning through execution.</p>
-        <p>Engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople and equipment operators support safe, reliable project delivery.</p>
+        <p>Experienced technical staff—from engineers, QA/QC and HSE inspectors to supervisors, skilled tradespeople, and equipment operators—are matched to project needs for safe, reliable delivery.</p>
         <button data-open="d1">Read More</button>
       </article>
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21h16M7 21V7l10-4M7 7h10M17 3v9"/><circle cx="17" cy="16" r="1.6"/></svg></div>
         <h3>Equipment Rentals</h3>
-        <p>Cranes, earthmoving machines, trucks and power equipment, with or without operators.</p>
+        <p>Cranes and earthmoving equipment for rent.</p>
         <button data-open="d2">Read More</button>
       </article>
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6"/></svg></div>
         <h3>Civil &amp; Mechanical Contracting</h3>
-        <p>Subcontract packages for civil, structural, piping and mechanical works.</p>
+        <p>Supervised civil and mechanical works.</p>
         <button data-open="d3">Read More</button>
       </article>
     </div>
@@ -472,7 +490,6 @@ const translations={
   "ZAKI BIN AHMED AL REBH GENERAL CONTRACTING EST.":"مؤسسة زكي بن أحمد الربح للمقاولات العامة",
   "Manpower, equipment and contracting":"القوى العاملة والمعدات والمقاولات","you can rely on":"التي يمكنكم الاعتماد عليها",
   "QUALITY MAN POWER • RELIABLE SERVICE..":"قوى عاملة مؤهلة • خدمات موثوقة",
-  "Technical manpower is our core service. We provide certified, experienced professionals—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—matched to your project needs from planning through execution.":"القوى العاملة الفنية هي خدمتنا الأساسية. نوفر كوادر معتمدة وذات خبرة، تشمل المهندسين ومفتشي ضمان ومراقبة الجودة والصحة والسلامة والبيئة والمشرفين والفنيين المهرة ومشغلي المعدات، بما يتناسب مع احتياجات مشروعكم من التخطيط وحتى التنفيذ.",
   "Our Services":"خدماتنا","About Orjuwan Contracting":"عن أورجوان للمقاولات",
   "We're providing the best customer service":"نقدم لكم أفضل خدمة للعملاء",
   "We take pride in delivering reliable, high-quality services to construction and industrial projects across the Kingdom of Saudi Arabia. We supply the people, the machines and the supervision, so your project keeps moving.":"نفخر بتقديم خدمات موثوقة وعالية الجودة لمشاريع البناء والصناعة في جميع أنحاء المملكة العربية السعودية. نوفر الكفاءات والمعدات والإشراف لضمان استمرار تقدم مشروعكم.",
@@ -484,12 +501,14 @@ const translations={
   "Where we work":"نطاق عملنا","Around the Kingdom of Saudi Arabia":"في جميع أنحاء المملكة العربية السعودية",
   "Sectors served":"القطاعات التي نخدمها","Construction, oil and gas, industrial maintenance":"الإنشاءات والنفط والغاز والصيانة الصناعية",
   "Services we offer":"الخدمات التي نقدمها","Technical Manpower":"القوى العاملة الفنية",
-  "Our primary service: experienced, certified technical personnel matched to your project needs, from planning through execution.":"خدمتنا الأساسية: توفير كوادر فنية مؤهلة ومعتمدة، تتناسب مع احتياجات مشروعكم من التخطيط وحتى التنفيذ.",
-  "Engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople and equipment operators support safe, reliable project delivery.":"مهندسون ومفتشو ضمان ومراقبة الجودة والصحة والسلامة والبيئة ومشرفون وفنيون مهرة ومشغلو معدات، لدعم تنفيذ المشاريع بأمان وموثوقية.",
+  "Experienced technical staff—from engineers, QA/QC and HSE inspectors to supervisors, skilled tradespeople, and equipment operators—are matched to project needs for safe, reliable delivery.":"تُطابق الكوادر الفنية ذات الخبرة، من المهندسين ومفتشي ضمان ومراقبة الجودة والصحة والسلامة والبيئة إلى المشرفين والفنيين المهرة ومشغلي المعدات، مع احتياجات المشروع لضمان تنفيذ آمن وموثوق.",
+  "Experienced technical staff—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—are matched to project requirements, helping clients maintain safe, reliable progress from planning through execution on site.":"نوفّر كوادر فنية ذات خبرة، تشمل المهندسين ومفتشي ضمان ومراقبة الجودة والصحة والسلامة والبيئة والمشرفين والفنيين المهرة ومشغلي المعدات، بما يتوافق مع متطلبات المشروع ويساعد العملاء على الحفاظ على سير العمل بأمان وموثوقية من التخطيط حتى التنفيذ في الموقع.",
   "Read More":"اقرأ المزيد","Equipment Rentals":"تأجير المعدات",
-  "Cranes, earthmoving machines, trucks and power equipment, with or without operators.":"رافعات ومعدات تحريك التربة وشاحنات ومعدات طاقة، مع مشغلين أو من دونهم.",
+  "Cranes and earthmoving equipment for rent.":"رافعات ومعدات تحريك التربة للإيجار.",
+  "Reliable rentals of cranes, trucks, and earthmoving equipment.":"تأجير موثوق للرافعات والشاحنات ومعدات تحريك التربة.",
   "Civil & Mechanical Contracting":"المقاولات المدنية والميكانيكية",
-  "Subcontract packages for civil, structural, piping and mechanical works.":"تنفيذ أعمال مقاولات من الباطن للأعمال المدنية والإنشائية والأنابيب والميكانيكا.",
+  "Supervised civil and mechanical works.":"أعمال مدنية وميكانيكية بإشراف.",
+  "Civil, structural, piping, and mechanical works, professionally supervised.":"أعمال مدنية وإنشائية وأنابيب وميكانيكا بإشراف مهني.",
   "Engineer walking through an industrial plant at sunset":"مهندس يتجول في منشأة صناعية عند الغروب",
   "What We Do":"ماذا نقدم","Technical and specialized manpower supply":"توفير القوى العاملة الفنية والمتخصصة",
   "Heavy equipment and crane rentals":"تأجير المعدات الثقيلة والرافعات","Civil and mechanical works":"الأعمال المدنية والميكانيكية",
@@ -552,7 +571,7 @@ const translations={
   "Piping fabrication and installation":"تصنيع وتركيب الأنابيب","Mechanical installation":"التركيبات الميكانيكية",
   "Painting and coating":"الطلاء والطلاءات الواقية","Maintenance and shutdown support":"دعم الصيانة وأعمال التوقف"
 };
-const language=document.getElementById('language');
+const language=document.getElementById('language'),languageLabel=language.querySelector('.language-label');
 const textNodes=[];
 const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
 while(walker.nextNode())if(walker.currentNode.nodeValue.trim())textNodes.push({node:walker.currentNode,english:walker.currentNode.nodeValue});
@@ -585,9 +604,10 @@ const setLanguage=code=>{
     if(element)element.setAttribute(name,arabic?translated:english);
   });
   document.querySelectorAll('dialog [data-close]').forEach(button=>button.setAttribute('aria-label',arabic?'إغلاق':'Close'));
-  language.setAttribute('aria-label',arabic?'اختر اللغة':'Select language');
+  languageLabel.textContent=arabic?'English':'العربية';
+  language.setAttribute('aria-label',arabic?'التبديل إلى الإنجليزية':'Switch to Arabic');
 };
-language.addEventListener('change',()=>setLanguage(language.value));
+language.addEventListener('click',()=>setLanguage(document.documentElement.lang==='en'?'ar':'en'));
 
 const menu=document.getElementById('menu'),burger=document.getElementById('burger');
 burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
