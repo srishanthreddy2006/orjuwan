@@ -86,7 +86,7 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 
 /* photo + accordion split */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-.splitpic{height:620px;border-radius:18px;background:url(images/refinery.jpg) center 25%/cover;clip-path:polygon(0 0,100% 0,92% 100%,0 100%)}
+.splitpic{height:620px;border-radius:var(--r-sm);background:url(images/refinery.jpg) center 25%/cover}
 details{border-bottom:1px solid #d9dce3}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:22px 4px;font-family:"Titillium Web",sans-serif;font-weight:700;font-size:1.5rem;color:var(--navy)}
 summary::-webkit-details-marker{display:none}
@@ -101,7 +101,7 @@ details .in li::before{content:"";position:absolute;left:0;top:11px;width:8px;he
 .exp{background:var(--gold)}
 .exp .title{color:#1b1b1d;text-align:center;margin-bottom:46px}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
-.tile .ph{height:270px;border-radius:14px;background-size:cover;background-position:center 30%;clip-path:polygon(3% 0,100% 0,97% 100%,0 100%);margin-bottom:20px;transition:transform .3s}
+.tile .ph{height:270px;border-radius:var(--r-sm);background-size:cover;background-position:center 30%;margin-bottom:20px;transition:transform .3s}
 .tile:hover .ph{transform:scale(1.02)}
 .tile h3{color:#1b1b1d;font-size:1.55rem;font-weight:600;margin-bottom:4px}
 .tile p{color:#2d2a25}
@@ -111,6 +111,7 @@ details .in li::before{content:"";position:absolute;left:0;top:11px;width:8px;he
 .logos div{height:150px;border:1px solid var(--line);border-radius:var(--r);background:#fff;display:grid;place-items:center;padding:20px;transition:border-color .25s,box-shadow .25s}
 .logos div:hover{border-color:var(--gold);box-shadow:0 10px 24px rgba(8,33,70,.08)}
 .logos img{max-height:100px;max-width:100%;width:auto;object-fit:contain}
+.logos img[alt="Anabeeb"]{transform:scale(1.15)}
 
 /* contact */
 .contact{display:grid;grid-template-columns:1fr 1.15fr;gap:0;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(8,33,70,.12)}
@@ -184,7 +185,7 @@ body{overflow-x:clip}
   .cards,.tiles{grid-template-columns:1fr}
   
   .fgrid{grid-template-columns:1fr 1fr}
-  .splitpic{height:380px;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}
+  .splitpic{height:380px}
 }
 @media (max-width:560px){
   section{padding:60px 0}
