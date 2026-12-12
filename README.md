@@ -9,6 +9,7 @@ Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. (CR 2053123342).
 index.html            the whole site (styles and scripts are inside)
 images/
   logo-mark.svg       hexagon logo (vector)
+  hero.jpg            hero background photo
   refinery.jpg        large photo beside the accordion
   manpower.jpg        "Skilled Manpower" photo
   maintenance.jpg     "Contracting Services" photo
@@ -28,12 +29,12 @@ then visit http://localhost:8000
 
 ## Before going live
 
-- Replace the placeholder phone number (`+966 00 000 0000` / `tel:+966000000000`)
-  and `[Add office address]`. Search for them in `index.html`.
+- Contact details (address, phone, emails) appear in the header, contact section and footer of `index.html`.
 - Edit the lists in the three "Read More" popups to match the work you offer.
 - Replace any photos you do not have rights to. Keep the same file names.
-- The contact form posts to https://formsubmit.co and delivers to
-  info@orjuwanz.com. The first submission sends a one-time activation email to
+- The contact form posts to https://formsubmit.co. It currently delivers to
+  srishanthreddy1020@gmail.com for testing. Before launch, change the form `action`
+  in `index.html` to `https://formsubmit.co/info@orjuwanz.com`. The first submission sends a one-time activation email to
   that address; click the link in it once.
 
 ## Deploy
