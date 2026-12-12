@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ORJUWAN CONTRACTING | Manpower, Equipment Rental &amp; Contracting in Saudi Arabia</title>
-<meta name="description" content="Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. (CR 2053123342). Certified manpower, heavy equipment and crane rental, and civil and mechanical contracting across Saudi Arabia.">
+<meta name="description" content="Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. Technical manpower, equipment rental, and civil and mechanical contracting around the Kingdom of Saudi Arabia.">
 <link rel="icon" href="images/logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +55,7 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 .hero::after{content:"";position:absolute;right:-60px;top:50%;width:520px;height:600px;transform:translateY(-50%);background:url(images/logo-mark.svg) center/contain no-repeat;opacity:.1}
 .hero .container{position:relative;z-index:1}
 .hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.8rem);font-weight:700;max-width:16ch;margin-bottom:20px;animation:up .9s ease both}
+.hero .tagline{font-size:.82rem;font-weight:600;letter-spacing:.08em;color:var(--gold);margin:-8px 0 12px;animation:up .9s .08s ease both}
 .hero p{max-width:560px;font-size:1.12rem;color:#d3dbea;margin-bottom:34px;animation:up .9s .15s ease both}
 .hero .acts{animation:up .9s .3s ease both}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
@@ -63,7 +64,7 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 .grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
 .ticks li{position:relative;padding-left:30px;margin-bottom:10px;color:var(--navy);font-weight:600}
 .ticks li::before{content:"";position:absolute;left:4px;top:8px;width:7px;height:13px;border:solid var(--gold);border-width:0 3px 3px 0;transform:rotate(45deg)}
-.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.counters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
 .counters div{background:var(--grey);border-radius:var(--r);border-bottom:3px solid var(--gold);padding:16px;text-align:center}
 .counters b{display:block;font-family:"Titillium Web",sans-serif;font-size:2.2rem;color:var(--navy);line-height:1.2}
 .counters span{font-size:.9rem}
@@ -74,8 +75,10 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 
 /* services */
 .grey{background:var(--grey)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.cards{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:40px 30px;text-align:center;transition:transform .25s,box-shadow .25s}
+.card.primary-service{border:2px solid var(--gold);box-shadow:0 10px 28px rgba(8,33,70,.1)}
+.card.primary-service h3{font-size:1.6rem}
 .card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(8,33,70,.12)}
 .card .ico{width:72px;height:72px;margin:0 auto 20px;background:var(--deep);border-radius:var(--r);display:grid;place-items:center}
 .card .ico svg{width:36px;height:36px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -170,7 +173,7 @@ body{overflow-x:clip}
 #top:hover{background:var(--deep);color:var(--gold)}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.logos{animation:none}.marq{overflow-x:auto}}
 @media (max-width:991px){
-  .brand small{display:none}
+  .brand small{display:block;font-size:.58rem;letter-spacing:.025em;max-width:220px}
   .menu{display:none;position:absolute;top:var(--h);left:0;right:0;background:var(--deep);flex-direction:column;gap:0;padding:6px 22px 16px;border-top:1px solid #1d3560}
   .menu.open{display:flex}
   .menu a{padding:12px 0;border-bottom:1px solid #1d3560}
@@ -187,7 +190,11 @@ body{overflow-x:clip}
   section{padding:60px 0}
   .title{font-size:1.9rem}
   .call{display:none}
-  .brand b{font-size:1.35rem}
+  .nav{gap:8px}
+  .brand{gap:8px}
+  .brand img{height:42px}
+  .brand b{font-size:1.25rem}
+  .brand small{font-size:.58rem;letter-spacing:.025em;max-width:220px}
   .btn.line{margin:12px 0 0}
   .two,.counters,.fgrid{grid-template-columns:1fr}
   .db ul{columns:1}
@@ -225,7 +232,8 @@ body{overflow-x:clip}
   <div class="hexes" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="container">
     <h1>Manpower, equipment and contracting <span>you can rely on</span></h1>
-    <p>A reliable provider of certified manpower, heavy equipment rental and contracting services across Saudi Arabia, committed to quality, safety and customer satisfaction.</p>
+    <p class="tagline">QUALITY MAN POWER • RELIABLE SERVICE..</p>
+    <p>Our core strength is technical manpower, supported by dependable equipment rentals and civil and mechanical contracting around the Kingdom of Saudi Arabia.</p>
     <div class="acts"><a class="btn" href="#services">Our Services</a><a class="btn line" href="#contact">Contact Us</a></div>
   </div>
 </section>
@@ -243,7 +251,7 @@ body{overflow-x:clip}
         <li>Ability to handle diverse and complex projects</li>
       </ul>
       <div class="counters">
-        <div><b data-n="500" data-plus>0</b><span>Certified Crew</span></div>
+        <div><b data-n="78" data-plus>0</b><span>Certified Crew</span></div>
         <div><b data-n="85" data-plus>0</b><span>Heavy Units in Our Fleet</span></div>
         <div><b data-n="4">0</b><span>Cities Covered</span></div>
       </div>
@@ -251,8 +259,7 @@ body{overflow-x:clip}
     <dl class="facts">
       <h3>Company at a glance</h3>
       <dt>Legal name</dt><dd>Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est.</dd>
-      <dt>Commercial registration</dt><dd>CR No. 2053123342</dd>
-      <dt>Where we work</dt><dd>Dammam, Jubail, Riyadh and NEOM</dd>
+      <dt>Where we work</dt><dd>Around the Kingdom of Saudi Arabia</dd>
       <dt>Sectors served</dt><dd>Construction, oil and gas, industrial maintenance</dd>
     </dl>
   </div>
@@ -262,10 +269,11 @@ body{overflow-x:clip}
   <div class="container">
     <div class="head"><span class="sub">Our Services</span><h2 class="title">Services we offer</h2></div>
     <div class="cards">
-      <article class="card">
+      <article class="card primary-service">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
         <h3>Technical Manpower</h3>
-        <p>Experienced and certified engineers, inspectors, supervisors, tradesmen and operators.</p>
+        <p>Our primary service: experienced, certified technical personnel matched to your project needs, from planning through execution.</p>
+        <p>Engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople and equipment operators support safe, reliable project delivery.</p>
         <button data-open="d1">Read More</button>
       </article>
       <article class="card">
@@ -308,13 +316,23 @@ body{overflow-x:clip}
   </div>
 </section>
 
+<section>
+  <div class="container">
+    <div class="head">
+      <span class="sub">Why Choose Us</span>
+      <h2 class="title">Because Quality and<br>Trust Matter.</h2>
+      <p>We are a leading Construction &amp; Project Support Division, actively engaged in workforce solutions for maintenance, construction, and industrial projects. Our team consists of skilled professionals dedicated to ensuring efficiency, safety, and quality in every project we undertake.</p>
+    </div>
+  </div>
+</section>
+
 <section class="exp">
   <div class="container">
     <h2 class="title">Our Experience &amp; Skill</h2>
     <div class="tiles">
-      <div class="tile"><div class="ph" style="background-image:url(images/manpower.jpg)" role="img" aria-label="Site professional with tablet"></div><h3>Skilled Manpower</h3><p>Certified professionals for every trade</p></div>
-      <div class="tile"><div class="ph" style="background-image:url(images/maintenance.jpg)" role="img" aria-label="Project team reviewing plans"></div><h3>Contracting Services</h3><p>We aim to deliver everything on time</p></div>
-      <div class="tile"><div class="ph" style="background-image:url(images/equipment.jpg)" role="img" aria-label="Worker using power equipment"></div><h3>Modern Equipment</h3><p>Reliable equipment maintained to industry standards</p></div>
+      <div class="tile"><div class="ph" style="background-image:url(images/manpower.jpg)" role="img" aria-label="Site professional with tablet"></div><h3>Technical Manpower</h3><p>Our core service: certified engineers, inspectors, supervisors, skilled tradespeople and operators for industrial and construction projects.</p></div>
+      <div class="tile"><div class="ph" style="background-image:url(images/maintenance.jpg)" role="img" aria-label="Project team reviewing plans"></div><h3>Contracting Services</h3><p>Civil, structural, piping and mechanical works supported by experienced project supervision.</p></div>
+      <div class="tile"><div class="ph" style="background-image:url(images/equipment.jpg)" role="img" aria-label="Worker using power equipment"></div><h3>Modern Equipment</h3><p>Reliable heavy equipment and crane rentals maintained to industry standards.</p></div>
     </div>
   </div>
 </section>
@@ -329,6 +347,8 @@ body{overflow-x:clip}
       <div><img src="images/clients/khonaini.png" alt="Khonaini International Co. Ltd"></div>
       <div><img src="images/clients/anabeeb.png" alt="Anabeeb"></div>
       <div><img src="images/clients/nsh.png" alt="NSH"></div>
+      <div><img src="images/clients/sisco.png" alt="SISCO"></div>
+      <div><img src="images/clients/nbc-aramco.png" alt="National Basics Company and Aramco"></div>
     </div></div>
   </div>
 </section>
@@ -370,7 +390,7 @@ body{overflow-x:clip}
   <div class="container fgrid">
     <div>
       <a class="brand" href="#home"><img src="images/logo-mark.svg" alt=""><span><b>ORJUWAN</b><small>GENERAL CONTRACTING EST.</small></span></a>
-      <p>Certified manpower, equipment rental and contracting across Saudi Arabia.<br>CR No. 2053123342</p>
+      <p>Technical manpower is our core service, supported by equipment rental and contracting around the Kingdom of Saudi Arabia.</p>
     </div>
     <div><h5>Quick Links</h5><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#clients">Clients</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <div><h5>Our Services</h5><ul><li><a href="#services">Technical Manpower</a></li><li><a href="#services">Equipment Rentals</a></li><li><a href="#services">Civil &amp; Mechanical Contracting</a></li></ul></div>

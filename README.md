@@ -1,7 +1,7 @@
 # Orjuwan Contracting website
 
 One-page static website (plain HTML, CSS and JavaScript, no build step) for
-Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est. (CR 2053123342).
+Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est.
 
 ## Structure
 
@@ -14,7 +14,7 @@ images/
   manpower.jpg        "Skilled Manpower" photo
   maintenance.jpg     "Contracting Services" photo
   equipment.jpg       "Modern Equipment" photo
-  clients/            six client logos
+  clients/            eight client logos
 ```
 
 ## Run locally
