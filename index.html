@@ -23,6 +23,7 @@ img{max-width:100%;display:block}
 ul{list-style:none}
 .container{max-width:1200px;margin:0 auto;padding:0 22px}
 section{padding:90px 0}
+.why-section{padding:32px 0}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .sub{display:block;color:var(--gold-d);font-family:"Titillium Web",sans-serif;font-weight:600;font-size:1rem;margin-bottom:8px}
 .title{font-size:2.5rem;font-weight:700;margin-bottom:18px}
@@ -33,6 +34,7 @@ section{padding:90px 0}
 .btn.navy{background:var(--navy);border-color:var(--navy);color:#fff}
 .btn.navy:hover{background:transparent;color:var(--navy)}
 .head{text-align:center;max-width:660px;margin:0 auto 50px}
+.section-label{text-transform:uppercase}
 
 /* header */
 header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;background:var(--deep);box-shadow:0 2px 14px rgba(8,33,70,.35)}
@@ -54,16 +56,17 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 .hero{background:linear-gradient(90deg,rgba(8,33,70,.93) 0%,rgba(8,33,70,.78) 48%,rgba(8,33,70,.4) 100%),url(images/hero.jpg) center 35%/cover,radial-gradient(circle at 80% 40%,#0f3a7a 0,var(--deep) 60%);color:#fff;position:relative;overflow:hidden;padding:120px 0 110px}
 .hero::after{content:"";position:absolute;right:-60px;top:50%;width:520px;height:600px;transform:translateY(-50%);background:url(images/logo-mark.svg) center/contain no-repeat;opacity:.1}
 .hero .container{position:relative;z-index:1}
-.hero-brand{font-family:"Titillium Web",sans-serif;font-size:clamp(3.6rem,7vw,5.8rem);font-weight:800;line-height:1;color:#fff;margin:0 0 16px;animation:up .9s ease both}
-.hero-company{max-width:none!important;color:#fff!important;font-size:clamp(1.05rem,2.2vw,1.65rem)!important;font-weight:700!important;line-height:1.25!important;letter-spacing:.01em;margin:0 0 24px!important;animation:up .9s .08s ease both}
-.hero h1{color:#fff;font-size:clamp(1.8rem,3.8vw,2.8rem);font-weight:700;max-width:16ch;margin-bottom:20px;animation:up .9s ease both}
+.hero-brand,.hero-company{max-width:none!important;color:#fff!important;font-size:clamp(1.05rem,2vw,1.55rem)!important;font-weight:700!important;line-height:1.25!important;letter-spacing:.01em!important;animation:up .9s ease both}
+.hero-brand{color:var(--gold)!important;margin:0!important}
+.hero-company{font-size:1rem!important;margin:0 0 24px!important}
+.hero h1{color:#fff;font-size:clamp(1.2rem,2.4vw,1.8rem);font-weight:700;max-width:16ch;margin-bottom:20px;animation:up .9s ease both}
 .hero h1.hero-headline{max-width:20ch;line-height:1.12;margin-bottom:18px}
 .hero h1.hero-headline span{display:block;color:#fff}
-.hero .hero-gold{max-width:none;color:var(--gold)!important;font-size:clamp(1.2rem,2.4vw,1.8rem)!important;font-weight:700!important;line-height:1.25!important;margin:0 0 22px!important;animation:up .9s .12s ease both}
-.hero .hero-description{max-width:650px;color:#fff!important;font-size:clamp(1.05rem,2vw,1.55rem)!important;line-height:1.35!important;font-weight:500;margin:0 0 18px!important;animation:up .9s .16s ease both}
+.hero .hero-gold{max-width:none;color:var(--gold)!important;font-size:clamp(1.05rem,2vw,1.55rem)!important;font-weight:700!important;line-height:1.25!important;margin:0 0 22px!important;animation:up .9s .12s ease both}
+.hero .hero-description{max-width:650px;color:#fff!important;font-size:1rem!important;line-height:1.75!important;font-weight:400!important;margin:0 0 18px!important;animation:up .9s .16s ease both}
 .hero .hero-core{max-width:none;color:#98b7d5!important;font-size:clamp(.95rem,1.6vw,1.25rem)!important;font-weight:500;margin:0 0 28px!important;animation:up .9s .2s ease both}
 .hero .tagline{font-size:.82rem;font-weight:600;letter-spacing:.08em;color:var(--gold);margin:-8px 0 12px;animation:up .9s .08s ease both}
-.hero p{max-width:560px;font-size:1.12rem;color:#d3dbea;margin-bottom:34px;animation:up .9s .15s ease both}
+.hero p{max-width:560px;font: size 2.2emrem;color:#d3dbea;margin-bottom:34px;animation:up .9s .15s ease both}
 .hero-services{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 28px;max-width:840px;margin-bottom:32px}
 .hero-service{border-inline-start:2px solid var(--gold);padding-inline-start:14px}
 .hero-service.primary{grid-row:span 2}
@@ -86,6 +89,7 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 .facts dd{color:#fff}
 .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .why-grid .sub{margin-bottom:8px}
+.why-label{text-transform:uppercase}
 .why-grid h2{margin-bottom:0;color:#242424}
 .why-grid p{font-size:1.12rem}
 
@@ -281,7 +285,7 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
     <p class="hero-company">ZAKI BIN AHMED AL REBH GENERAL CONTRACTING EST.</p>
     <h1 class="hero-headline">YOUR TRUSTED <span>MANPOWER SUPPLY<br>PARTNER IN SAUDI ARABIA</span></h1>
     <p class="hero-gold">Quality Manpower. Professional Excellence. Trusted Results.</p>
-    <p class="hero-description">A reliable provider of skilled and qualified manpower, committed to delivering professional workforce solutions with a strong focus on quality, safety, efficiency, and customer satisfaction.</p>
+    <p class="hero-description">Providing skilled and qualified manpower with a commitment to quality, safety, reliability, and customer satisfaction.</p>
     <p class="hero-core">Manpower Supply – Our Core Business</p>
     <div class="acts"><a class="btn" href="#services">Our Services</a><a class="btn line" href="#contact">Contact Us</a></div>
   </div>
@@ -290,7 +294,7 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
 <section id="about">
   <div class="container grid2">
     <div>
-      <span class="sub about-head">ABOUT ORJUWAN CONTRACTING</span>
+      <span class="sub about-head">ABOUT ORJUWAN</span>
       <h2 class="title">We're providing the best customer service</h2>
       <p style="margin-bottom:20px">At ORJUWAN, we provide skilled manpower, equipment rentals, and reliable contracting across Saudi Arabia—delivering safe, efficient, high-quality solutions tailored to each project.</p>
       <ul class="ticks">
@@ -314,13 +318,15 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
   </div>
 </section>
 
-<section>
-  <div class="container why-grid">
-    <div>
-      <span class="sub">Why Choose Us</span>
-      <h2 class="title">Because Quality and<br>Trust Matter.</h2>
+<section class="why-section">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <span class="sub why-label">Why Choose Us</span>
+        <h2 class="title">Because Quality and<br>Trust Matter.</h2>
+      </div>
+      <p>We are a leading Construction &amp; Project Support Division, actively engaged in workforce solutions for maintenance, construction, and industrial projects. Our team consists of skilled professionals dedicated to ensuring efficiency, safety, and quality in every project we undertake.</p>
     </div>
-    <p>We are a leading Construction &amp; Project Support Division, actively engaged in workforce solutions for maintenance, construction, and industrial projects. Our team consists of skilled professionals dedicated to ensuring efficiency, safety, and quality in every project we undertake.</p>
   </div>
 </section>
 
@@ -350,7 +356,7 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
 
 <section class="grey" id="services">
   <div class="container">
-    <div class="head"><span class="sub">Our Services</span><h2 class="title">Services we offer</h2></div>
+    <div class="head"><span class="sub section-label">Our Services</span><h2 class="title">Services we offer</h2></div>
     <div class="cards">
       <article class="card primary-service">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
@@ -387,7 +393,7 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
 
 <section id="clients">
   <div class="container">
-    <div class="head"><span class="sub">Trusted By</span><h2 class="title">Our Clients</h2></div>
+    <div class="head"><span class="sub section-label">Trusted By</span><h2 class="title">Our Clients</h2></div>
     <div class="marq"><div class="logos">
       <div><img src="images/clients/kanooz.png" alt="Kanooz Contracting Co"></div>
       <div><img src="images/clients/gulf-asia.png" alt="Gulf Asia"></div>
@@ -403,7 +409,7 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
 
 <section class="grey" id="contact">
   <div class="container">
-    <div class="head"><span class="sub">Contact Us</span><h2 class="title">We are available here</h2></div>
+    <div class="head"><span class="sub section-label">Contact Us</span><h2 class="title">We are available here</h2></div>
     <div class="contact">
       <div class="cinfo">
         <h3>Get in touch</h3>
@@ -494,12 +500,12 @@ const translations={
   "MANPOWER SUPPLY":"لتوفير القوى العاملة",
   "PARTNER IN SAUDI ARABIA":"في المملكة العربية السعودية",
   "Quality Manpower. Professional Excellence. Trusted Results.":"قوى عاملة مؤهلة. تميز مهني. نتائج موثوقة.",
-  "A reliable provider of skilled and qualified manpower, committed to delivering professional workforce solutions with a strong focus on quality, safety, efficiency, and customer satisfaction.":"مزود موثوق للقوى العاملة الماهرة والمؤهلة، ملتزم بتقديم حلول احترافية للقوى العاملة مع تركيز قوي على الجودة والسلامة والكفاءة ورضا العملاء.",
+  "Providing skilled and qualified manpower with a commitment to quality, safety, reliability, and customer satisfaction.":"نقدم قوى عاملة مؤهلة وماهرة مع التزام بالجودة والسلامة والموثوقية ورضا العملاء.",
   "Manpower Supply – Our Core Business":"توفير القوى العاملة – نشاطنا الأساسي",
   "Manpower, equipment and contracting":"القوى العاملة والمعدات والمقاولات","you can rely on":"التي يمكنكم الاعتماد عليها",
   "QUALITY MAN POWER • RELIABLE SERVICE..":"قوى عاملة مؤهلة • خدمات موثوقة",
   "Our Services":"خدماتنا","About Orjuwan Contracting":"عن أورجوان للمقاولات",
-  "ABOUT ORJUWAN CONTRACTING":"عن أورجوان للمقاولات",
+  "ABOUT ORJUWAN":"عن أورجوان",
   "We're providing the best customer service":"نقدم لكم أفضل خدمة للعملاء",
   "At ORJUWAN, we provide skilled manpower, equipment rentals, and reliable contracting across Saudi Arabia—delivering safe, efficient, high-quality solutions tailored to each project.":"في أورجوان، نوفر قوى عاملة ماهرة وتأجير المعدات وخدمات مقاولات موثوقة في جميع أنحاء المملكة العربية السعودية، مع حلول آمنة وفعالة وعالية الجودة تناسب كل مشروع.",
   "Certified and experienced workforce":"قوى عاملة معتمدة وذات خبرة","Supervision by qualified professionals":"إشراف من مختصين مؤهلين",
