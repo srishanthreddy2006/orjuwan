@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --deep:#082146; --navy:#0a2a66; --gold:#cc9a5c; --gold-d:#b0803f; --grey:#f4f4f4;
+  --deep:#082146; --navy:#0a2a66; --gold:#cc9a5c; --gold-d:#b0803; --grey:#f4f4f4;
   --text:#3d4452; --line:#e3e6ec; --r:12px; --r-sm:8px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -54,7 +54,14 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 .hero{background:linear-gradient(90deg,rgba(8,33,70,.93) 0%,rgba(8,33,70,.78) 48%,rgba(8,33,70,.4) 100%),url(images/hero.jpg) center 35%/cover,radial-gradient(circle at 80% 40%,#0f3a7a 0,var(--deep) 60%);color:#fff;position:relative;overflow:hidden;padding:120px 0 110px}
 .hero::after{content:"";position:absolute;right:-60px;top:50%;width:520px;height:600px;transform:translateY(-50%);background:url(images/logo-mark.svg) center/contain no-repeat;opacity:.1}
 .hero .container{position:relative;z-index:1}
-.hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.8rem);font-weight:700;max-width:16ch;margin-bottom:20px;animation:up .9s ease both}
+.hero-brand{font-family:"Titillium Web",sans-serif;font-size:clamp(3.6rem,7vw,5.8rem);font-weight:800;line-height:1;color:#fff;margin:0 0 16px;animation:up .9s ease both}
+.hero-company{max-width:none!important;color:#fff!important;font-size:clamp(1.05rem,2.2vw,1.65rem)!important;font-weight:700!important;line-height:1.25!important;letter-spacing:.01em;margin:0 0 24px!important;animation:up .9s .08s ease both}
+.hero h1{color:#fff;font-size:clamp(1.8rem,3.8vw,2.8rem);font-weight:700;max-width:16ch;margin-bottom:20px;animation:up .9s ease both}
+.hero h1.hero-headline{max-width:20ch;line-height:1.12;margin-bottom:18px}
+.hero h1.hero-headline span{display:block;color:#fff}
+.hero .hero-gold{max-width:none;color:var(--gold)!important;font-size:clamp(1.2rem,2.4vw,1.8rem)!important;font-weight:700!important;line-height:1.25!important;margin:0 0 22px!important;animation:up .9s .12s ease both}
+.hero .hero-description{max-width:650px;color:#fff!important;font-size:clamp(1.05rem,2vw,1.55rem)!important;line-height:1.35!important;font-weight:500;margin:0 0 18px!important;animation:up .9s .16s ease both}
+.hero .hero-core{max-width:none;color:#98b7d5!important;font-size:clamp(.95rem,1.6vw,1.25rem)!important;font-weight:500;margin:0 0 28px!important;animation:up .9s .2s ease both}
 .hero .tagline{font-size:.82rem;font-weight:600;letter-spacing:.08em;color:var(--gold);margin:-8px 0 12px;animation:up .9s .08s ease both}
 .hero p{max-width:560px;font-size:1.12rem;color:#d3dbea;margin-bottom:34px;animation:up .9s .15s ease both}
 .hero-services{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 28px;max-width:840px;margin-bottom:32px}
@@ -66,6 +73,7 @@ header{--h:84px;transition:box-shadow .3s;position:sticky;top:0;z-index:50;backg
 
 /* about */
 .grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.about-head{text-align:center;text-transform:uppercase;width:100%}
 .ticks li{position:relative;padding-left:30px;margin-bottom:10px;color:var(--navy);font-weight:600}
 .ticks li::before{content:"";position:absolute;left:4px;top:8px;width:7px;height:13px;border:solid var(--gold);border-width:0 3px 3px 0;transform:rotate(45deg)}
 .counters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
@@ -148,13 +156,14 @@ footer .brand{margin-bottom:16px}
 .copy{border-top:1px solid #1d3560;padding:20px 0;text-align:center;font-size:.9rem}
 
 /* popups */
-dialog{border:0;border-radius:16px;overflow:hidden;overscroll-behavior:contain;max-width:820px;width:calc(100% - 28px);margin:auto;padding:0;max-height:88vh;overflow-y:auto}
+dialog{background:#fff;color:var(--navy);border:0;border-radius:16px;overflow:hidden;overscroll-behavior:contain;max-width:820px;width:calc(100% - 28px);margin:auto;padding:0;max-height:88vh}
+dialog[open]{display:flex;flex-direction:column}
 dialog::backdrop{background:rgba(8,33,70,.7)}
-.dh{background:var(--deep);padding:20px 28px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.dh{background:var(--deep);padding:20px 28px;display:flex;justify-content:space-between;align-items:center;position:relative;top:0;flex:none;z-index:2}
 .dh h4{color:#fff;text-transform:uppercase;letter-spacing:.05em;font-size:1.1rem}
 .dh button{background:none;border:0;color:#fff;font-size:2rem;line-height:1;cursor:pointer}
 .dh button:hover{color:var(--gold)}
-.db{padding:26px 28px 34px}
+.db{background:#fff;color:var(--navy);box-sizing:border-box;width:100%;min-height:0;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;padding:26px 28px 34px}
 .db h5{color:var(--navy);margin:18px 0 8px;font-size:1.1rem}
 .db ul{columns:2;column-gap:30px}
 .db li{position:relative;padding-left:24px;margin-bottom:5px;break-inside:avoid}
@@ -268,19 +277,12 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
 <section class="hero" id="home">
   <div class="hexes" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="container">
-    <h1>Manpower, equipment and contracting <span>you can rely on</span></h1>
-    <p class="tagline">QUALITY MAN POWER • RELIABLE SERVICE..</p>
-    <div class="hero-services">
-      <article class="hero-service primary">
-        <p>Experienced technical staff—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—are matched to project requirements, helping clients maintain safe, reliable progress from planning through execution on site.</p>
-      </article>
-      <article class="hero-service">
-        <p>Reliable rentals of cranes, trucks, and earthmoving equipment.</p>
-      </article>
-      <article class="hero-service">
-        <p>Civil, structural, piping, and mechanical works, professionally supervised.</p>
-      </article>
-    </div>
+    <p class="hero-brand">ORJUWAN</p>
+    <p class="hero-company">ZAKI BIN AHMED AL REBH GENERAL CONTRACTING EST.</p>
+    <h1 class="hero-headline">YOUR TRUSTED <span>MANPOWER SUPPLY<br>PARTNER IN SAUDI ARABIA</span></h1>
+    <p class="hero-gold">Quality Manpower. Professional Excellence. Trusted Results.</p>
+    <p class="hero-description">A reliable provider of skilled and qualified manpower, committed to delivering professional workforce solutions with a strong focus on quality, safety, efficiency, and customer satisfaction.</p>
+    <p class="hero-core">Manpower Supply – Our Core Business</p>
     <div class="acts"><a class="btn" href="#services">Our Services</a><a class="btn line" href="#contact">Contact Us</a></div>
   </div>
 </section>
@@ -288,9 +290,9 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
 <section id="about">
   <div class="container grid2">
     <div>
-      <span class="sub">About Orjuwan Contracting</span>
+      <span class="sub about-head">ABOUT ORJUWAN CONTRACTING</span>
       <h2 class="title">We're providing the best customer service</h2>
-      <p style="margin-bottom:20px">We take pride in delivering reliable, high-quality services to construction and industrial projects across the Kingdom of Saudi Arabia. We supply the people, the machines and the supervision, so your project keeps moving.</p>
+      <p style="margin-bottom:20px">At ORJUWAN, we provide skilled manpower, equipment rentals, and reliable contracting across Saudi Arabia—delivering safe, efficient, high-quality solutions tailored to each project.</p>
       <ul class="ticks">
         <li>Certified and experienced workforce</li>
         <li>Supervision by qualified professionals</li>
@@ -298,9 +300,9 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
         <li>Ability to handle diverse and complex projects</li>
       </ul>
       <div class="counters">
-        <div><b data-n="78" data-plus>0</b><span>Certified Crew</span></div>
-        <div><b data-n="85" data-plus>0</b><span>Heavy Units in Our Fleet</span></div>
-        <div><b data-n="4">0</b><span>Cities Covered</span></div>
+        <div><b data-n="78" data-plus>0</b><span>Finished Project</span></div>
+        <div><b data-n="47" data-plus>0</b><span>Happy Customers</span></div>
+        <div><b data-n="27" data-plus>0</b><span>Qualified Contractors</span></div>
       </div>
     </div>
     <dl class="facts">
@@ -312,29 +314,13 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
   </div>
 </section>
 
-<section class="grey" id="services">
-  <div class="container">
-    <div class="head"><span class="sub">Our Services</span><h2 class="title">Services we offer</h2></div>
-    <div class="cards">
-      <article class="card primary-service">
-        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
-        <h3>Technical Manpower</h3>
-        <p>Experienced technical staff—from engineers, QA/QC and HSE inspectors to supervisors, skilled tradespeople, and equipment operators—are matched to project needs for safe, reliable delivery.</p>
-        <button data-open="d1">Read More</button>
-      </article>
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21h16M7 21V7l10-4M7 7h10M17 3v9"/><circle cx="17" cy="16" r="1.6"/></svg></div>
-        <h3>Equipment Rentals</h3>
-        <p>Cranes and earthmoving equipment for rent.</p>
-        <button data-open="d2">Read More</button>
-      </article>
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6"/></svg></div>
-        <h3>Civil &amp; Mechanical Contracting</h3>
-        <p>Supervised civil and mechanical works.</p>
-        <button data-open="d3">Read More</button>
-      </article>
+<section>
+  <div class="container why-grid">
+    <div>
+      <span class="sub">Why Choose Us</span>
+      <h2 class="title">Because Quality and<br>Trust Matter.</h2>
     </div>
+    <p>We are a leading Construction &amp; Project Support Division, actively engaged in workforce solutions for maintenance, construction, and industrial projects. Our team consists of skilled professionals dedicated to ensuring efficiency, safety, and quality in every project we undertake.</p>
   </div>
 </section>
 
@@ -362,13 +348,29 @@ html[dir="rtl"] body input[type="email"],html[dir="rtl"] body input[type="tel"]{
   </div>
 </section>
 
-<section>
-  <div class="container why-grid">
-    <div>
-      <span class="sub">Why Choose Us</span>
-      <h2 class="title">Because Quality and<br>Trust Matter.</h2>
+<section class="grey" id="services">
+  <div class="container">
+    <div class="head"><span class="sub">Our Services</span><h2 class="title">Services we offer</h2></div>
+    <div class="cards">
+      <article class="card primary-service">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
+        <h3>Technical Manpower</h3>
+        <p>We provide skilled and experienced professionals to meet diverse project requirements with quality and reliability.</p>
+        <button data-open="d1">Read More</button>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21h16M7 21V7l10-4M7 7h10M17 3v9"/><circle cx="17" cy="16" r="1.6"/></svg></div>
+        <h3>Equipment Rentals</h3>
+        <p>We offer quality, well-maintained equipment and machinery to support your project needs.</p>
+        <button data-open="d2">Read More</button>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6"/></svg></div>
+        <h3>Civil &amp; Mechanical Contracting</h3>
+        <p>We deliver reliable civil and mechanical contracting solutions with a focus on quality and efficiency.</p>
+        <button data-open="d3">Read More</button>
+      </article>
     </div>
-    <p>We are a leading Construction &amp; Project Support Division, actively engaged in workforce solutions for maintenance, construction, and industrial projects. Our team consists of skilled professionals dedicated to ensuring efficiency, safety, and quality in every project we undertake.</p>
   </div>
 </section>
 
@@ -488,14 +490,22 @@ const translations={
   "Main":"القائمة الرئيسية","Home":"الرئيسية","About":"من نحن","Services":"خدماتنا","Clients":"عملاؤنا","Contact Us":"اتصل بنا",
   "Call Us Now!":"اتصل بنا الآن!","Menu":"القائمة","Select language":"اختر اللغة",
   "ZAKI BIN AHMED AL REBH GENERAL CONTRACTING EST.":"مؤسسة زكي بن أحمد الربح للمقاولات العامة",
+  "YOUR TRUSTED":"شريككم الموثوق",
+  "MANPOWER SUPPLY":"لتوفير القوى العاملة",
+  "PARTNER IN SAUDI ARABIA":"في المملكة العربية السعودية",
+  "Quality Manpower. Professional Excellence. Trusted Results.":"قوى عاملة مؤهلة. تميز مهني. نتائج موثوقة.",
+  "A reliable provider of skilled and qualified manpower, committed to delivering professional workforce solutions with a strong focus on quality, safety, efficiency, and customer satisfaction.":"مزود موثوق للقوى العاملة الماهرة والمؤهلة، ملتزم بتقديم حلول احترافية للقوى العاملة مع تركيز قوي على الجودة والسلامة والكفاءة ورضا العملاء.",
+  "Manpower Supply – Our Core Business":"توفير القوى العاملة – نشاطنا الأساسي",
   "Manpower, equipment and contracting":"القوى العاملة والمعدات والمقاولات","you can rely on":"التي يمكنكم الاعتماد عليها",
   "QUALITY MAN POWER • RELIABLE SERVICE..":"قوى عاملة مؤهلة • خدمات موثوقة",
   "Our Services":"خدماتنا","About Orjuwan Contracting":"عن أورجوان للمقاولات",
+  "ABOUT ORJUWAN CONTRACTING":"عن أورجوان للمقاولات",
   "We're providing the best customer service":"نقدم لكم أفضل خدمة للعملاء",
-  "We take pride in delivering reliable, high-quality services to construction and industrial projects across the Kingdom of Saudi Arabia. We supply the people, the machines and the supervision, so your project keeps moving.":"نفخر بتقديم خدمات موثوقة وعالية الجودة لمشاريع البناء والصناعة في جميع أنحاء المملكة العربية السعودية. نوفر الكفاءات والمعدات والإشراف لضمان استمرار تقدم مشروعكم.",
+  "At ORJUWAN, we provide skilled manpower, equipment rentals, and reliable contracting across Saudi Arabia—delivering safe, efficient, high-quality solutions tailored to each project.":"في أورجوان، نوفر قوى عاملة ماهرة وتأجير المعدات وخدمات مقاولات موثوقة في جميع أنحاء المملكة العربية السعودية، مع حلول آمنة وفعالة وعالية الجودة تناسب كل مشروع.",
   "Certified and experienced workforce":"قوى عاملة معتمدة وذات خبرة","Supervision by qualified professionals":"إشراف من مختصين مؤهلين",
   "Strong focus on quality, safety and trust":"تركيز راسخ على الجودة والسلامة والثقة","Ability to handle diverse and complex projects":"القدرة على تنفيذ مشاريع متنوعة ومعقدة",
   "Certified Crew":"كوادر معتمدة","Heavy Units in Our Fleet":"معدة ثقيلة ضمن أسطولنا","Cities Covered":"مدن نخدمها",
+  "Finished Project":"مشروع منجز","Happy Customers":"عميل راضٍ","Qualified Contractors":"مقاول مؤهل",
   "Company at a glance":"لمحة عن الشركة","Legal name":"الاسم القانوني",
   "Orjuwan Zaki Bin Ahmed Al Rebh General Contracting Est.":"مؤسسة أورجوان زكي بن أحمد الربح للمقاولات العامة",
   "Where we work":"نطاق عملنا","Around the Kingdom of Saudi Arabia":"في جميع أنحاء المملكة العربية السعودية",
@@ -504,6 +514,9 @@ const translations={
   "Experienced technical staff—from engineers, QA/QC and HSE inspectors to supervisors, skilled tradespeople, and equipment operators—are matched to project needs for safe, reliable delivery.":"تُطابق الكوادر الفنية ذات الخبرة، من المهندسين ومفتشي ضمان ومراقبة الجودة والصحة والسلامة والبيئة إلى المشرفين والفنيين المهرة ومشغلي المعدات، مع احتياجات المشروع لضمان تنفيذ آمن وموثوق.",
   "Experienced technical staff—including engineers, QA/QC and HSE inspectors, supervisors, skilled tradespeople, and equipment operators—are matched to project requirements, helping clients maintain safe, reliable progress from planning through execution on site.":"نوفّر كوادر فنية ذات خبرة، تشمل المهندسين ومفتشي ضمان ومراقبة الجودة والصحة والسلامة والبيئة والمشرفين والفنيين المهرة ومشغلي المعدات، بما يتوافق مع متطلبات المشروع ويساعد العملاء على الحفاظ على سير العمل بأمان وموثوقية من التخطيط حتى التنفيذ في الموقع.",
   "Read More":"اقرأ المزيد","Equipment Rentals":"تأجير المعدات",
+  "We provide skilled and experienced professionals to meet diverse project requirements with quality and reliability.":"نوفر متخصصين مهرة وذوي خبرة لتلبية متطلبات المشاريع المتنوعة بالجودة والموثوقية.",
+  "We offer quality, well-maintained equipment and machinery to support your project needs.":"نوفر معدات وآليات عالية الجودة ومصانة جيداً لدعم احتياجات مشروعكم.",
+  "We deliver reliable civil and mechanical contracting solutions with a focus on quality and efficiency.":"نقدم حلولاً موثوقة للمقاولات المدنية والميكانيكية مع التركيز على الجودة والكفاءة.",
   "Cranes and earthmoving equipment for rent.":"رافعات ومعدات تحريك التربة للإيجار.",
   "Reliable rentals of cranes, trucks, and earthmoving equipment.":"تأجير موثوق للرافعات والشاحنات ومعدات تحريك التربة.",
   "Civil & Mechanical Contracting":"المقاولات المدنية والميكانيكية",

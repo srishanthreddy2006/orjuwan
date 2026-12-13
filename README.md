@@ -33,10 +33,9 @@ then visit http://localhost:8000
 - Contact details (address, phone, emails) appear in the header, contact section and footer of `index.html`.
 - Edit the lists in the three "Read More" popups to match the work you offer.
 - Replace any photos you do not have rights to. Keep the same file names.
-- The contact form posts to https://formsubmit.co. It currently delivers to
-  srishanthreddy1020@gmail.com for testing. Before launch, change the form `action`
-  in `index.html` to `https://formsubmit.co/info@orjuwanz.com`. The first submission sends a one-time activation email to
-  that address; click the link in it once.
+- The contact form posts to `https://formsubmit.co/info@orjuwanz.com`. FormSubmit
+  requires confirming its one-time activation email at that address before it
+  will deliver enquiries.
 
 ## Deploy
 
